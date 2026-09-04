@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#07080c">
+  <meta name="description" content="V5 AI Native：用 Harness 与原子能力编排重构多模态内容审核，由孔琳凯设计。">
+  <meta property="og:title" content="V5 AI Native｜孔琳凯项目档案">
+  <meta property="og:description" content="从 24 个垂类 Agent 到 5 类原子能力 + 主 Agent 编排。">
+  <title>V5 AI Native｜孔琳凯项目档案</title>
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/styles.css">
+</head>
+<body>
+  <div class="progress" aria-hidden="true"></div><div class="noise" aria-hidden="true"></div><canvas class="page-field" aria-hidden="true"></canvas>
+  <div class="nav-wrap shell"><nav class="nav" aria-label="主导航"><a class="brand" href="../index.html"><span class="brand-mark"></span><span>KAI / AGENT SYSTEMS</span></a><div class="nav-links"><a href="../index.html#projects">全部项目</a><a href="kongkong-harness.html">Kongkong Harness</a><a class="nav-cta" href="../assets/Kong-Linkai-FDE-Resume.pdf" download>下载简历</a></div></nav></div>
+
+  <main>
+    <header class="project-hero shell">
+      <div class="eyebrow" data-reveal>Project 02 · AI Native · Multi-Agent Architecture</div>
+      <h1 data-reveal>V5<br><span class="gradient">AI Native</span></h1>
+      <p class="hero-lead" data-reveal>基于 Harness 与原子能力编排重构多模态自动审核：不再复制人审 SOP，而是从 Agent 的信息处理模式与能力边界出发，重新设计任务、流程、规则和人机分工。</p>
+      <div class="project-metrics" data-reveal>
+        <div class="metric"><strong>24 → 5</strong><span>垂类 Agent → 原子能力</span></div>
+        <div class="metric"><strong>418</strong><span>三级标签</span></div>
+        <div class="metric"><strong>3 Modal</strong><span>视频帧 / ASR / OCR</span></div>
+        <div class="metric"><strong>Week → Day</strong><span>迭代周期</span></div>
+      </div>
+    </header>
+
+    <div class="shell project-layout">
+      <aside class="project-toc" aria-label="项目目录"><span class="toc-title">PROJECT INDEX</span><a href="#logic">01 业务逻辑</a><a href="#challenge">02 难点</a><a href="#compare">03 方案</a><a href="#atomic">04 原子能力</a><a href="#path">05 实现路径</a><a href="#rebuild">06 模式重构</a><a href="#outcome">07 成果</a></aside>
+
+      <article class="project-content">
+        <section class="story-section" id="logic" data-reveal>
+          <div class="story-no">01 / BUSINESS LOGIC</div><h2>1 分钟弱证据，判定 400+ 细粒度标签</h2>
+          <p>系统从大盘开播直播中固定随机抽取 1 分钟切片，联合 ASR、OCR 与标题作为输入。原流程先由模型预标一级标签，再分流到 26 个垂类 BPO 队列，由人工完成 400+ 三级标签判定，最终进入质检与 Badcase 回流。</p>
+          <figure class="evidence-frame"><img data-zoom src="../assets/boards/v5-business-flow.svg" alt="V5 业务逻辑全链路"><figcaption class="caption"><span>大盘开播 → 固定切片 → 一级预标 → 垂类人审 → 质检回流</span><span>原始矢量画板</span></figcaption></figure>
+          <div class="evidence-grid">
+            <figure class="evidence-frame"><img data-zoom src="../assets/images/v5-audit-content.png" alt="V5 审核内容界面"><figcaption class="caption"><span>一分钟切片、ASR、OCR 与标签审核</span><span>原始业务截图</span></figcaption></figure>
+            <figure class="evidence-frame"><img data-zoom src="../assets/images/v5-covered-categories.png" alt="V5 覆盖的业务垂类队列"><figcaption class="caption"><span>多垂类队列与覆盖范围</span><span>原始业务截图</span></figcaption></figure>
+          </div>
+          <div class="callout"><strong>核心矛盾：</strong>输入是极度截断且带噪声的弱证据，输出却要求覆盖 29 个一级、122 个二级、418 个三级标签的强判定。照搬人审流程，只会把人的认知负担复制给 Agent。</div>
+        </section>
+
+        <section class="story-section" id="challenge" data-reveal>
+          <div class="story-no">02 / HARD PROBLEMS</div><h2>问题不只是“模型不够准”</h2>
+          <div class="challenge-grid">
+            <div class="challenge"><div class="num">01</div><h3>弱证据 → 强判定</h3><p>固定随机 1 分钟片段缺少全场语境，却要输出细到三级的业务标签，信息量与精度要求严重不匹配。</p></div>
+            <div class="challenge"><div class="num">02</div><h3>多模态信号有噪声</h3><p>ASR 受口音与术语影响，OCR 受遮挡与模糊影响，抽帧可能命中无关画面，单一路信号都不可靠。</p></div>
+            <div class="challenge"><div class="num">03</div><h3>标签依赖与边界模糊</h3><p>一级、二级、三级存在依赖，同一切片可能同时具有宠物、电商、才艺等特征，交叉 Case 难以硬判。</p></div>
+            <div class="challenge"><div class="num">04</div><h3>垂类的证据权重不同</h3><p>画风与非真人场景更依赖视觉帧，另一些场景高度依赖 ASR；统一权重会掩盖真实能力边界。</p></div>
+          </div>
+          <figure class="evidence-frame"><img data-zoom src="../assets/boards/v5-architecture.svg" alt="V5 从传统方案到 AI Native 的总体架构"><figcaption class="caption"><span>从传统三板斧到原子能力驱动的 AI Native 方案</span><span>原始矢量画板</span></figcaption></figure>
+        </section>
+
+        <section class="story-section" id="compare" data-reveal>
+          <div class="story-no">03 / REFRAME</div><h2>从“模仿人审”到“围绕 Agent 重做流程”</h2>
+          <div class="comparison">
+            <div class="compare-card legacy" style="--accent:var(--rose)"><div class="mode">TRADITIONAL / HUMAN-CENTERED</div><h3>人怎么工作，我帮人提效</h3><p>人审 SOP 写成 PE，决策树翻译成 Graph；24 个垂类各自建设 Agent、模型、Prompt 和知识库。Badcase、规则、指标仍全部由人发现与维护。</p><p><strong>长期上限：</strong>能力重复建设、规则漂移、弱证据硬判、万 Case 成本高。</p></div>
+            <div class="compare-card native" style="--accent:var(--mint)"><div class="mode">AI NATIVE / AGENT-CENTERED</div><h3>Agent 能做什么，流程就怎么设计</h3><p>按 Agent 的信息处理模式重构信息结构、决策结构与反馈结构；Agent 负责确定 Case，人只仲裁边界并推动规则演化。</p><p><strong>核心变化：</strong>从按垂类重复建设，转为原子能力共享与组合。</p></div>
+          </div>
+          <h3>传统方案：24 个垂类的独立技术栈</h3>
+          <p>每个垂类分别维护“大模型 + PE + SFT 小模型 + 知识库”的混合方案，通用的切片解析、证据抽取、电商识别与语义能力无法复用，新垂类仍需从零搭建。</p>
+          <figure class="evidence-frame"><img data-zoom src="../assets/boards/v5-traditional-solution.svg" alt="传统方案中 24 个垂类各自独立建设"><figcaption class="caption"><span>24 套独立技术栈：能力隔离、维护成本指数增长</span><span>原始矢量画板</span></figcaption></figure>
+
+          <h3>AI Native：原子能力编排 + Harness 闭环自驱</h3>
+          <p>先判断切片证据是否有效，再统一提取视觉、ASR、OCR、标题与动作等事实；按所需能力路由，组合候选标签，处理冲突。确定 Case 自动提交，不确定 Case 携带边界类型、证据与原因返回人工。</p>
+          <figure class="evidence-frame"><img data-zoom src="../assets/boards/v5-ai-native-business-compare.svg" alt="V5 AI Native 业务流程与边界回流"><figcaption class="caption"><span>Agent 感知边界 → 确定 Case 自动提交 / 边界 Case 人工仲裁</span><span>原始矢量画板</span></figcaption></figure>
+          <figure class="evidence-frame"><img data-zoom src="../assets/boards/v5-ai-native-tech.svg" alt="V5 原子能力与 Harness 技术架构"><figcaption class="caption"><span>原子能力 × Harness 杠杆：能力独立建设、跨垂类复用</span><span>原始矢量画板</span></figcaption></figure>
+        </section>
+
+        <section class="story-section" id="atomic" data-reveal>
+          <div class="story-no">04 / ATOMIC CAPABILITIES</div><h2>从标签树反推可复用能力</h2>
+          <p>不是按组织或垂类边界拆 Agent，而是从 29 个一级、122 个二级、418 个三级标签中，反向抽象完成判断所需的最小、可独立评测、可组合复用的能力单元。</p>
+          <figure class="evidence-frame"><img data-zoom src="../assets/images/v5-atomic-capabilities.png" alt="V5 标签体系与五类原子能力全景"><figcaption class="caption"><span>29 个一级 / 122 个二级 / 418 个三级标签 → 5 类原子能力</span><span>原始项目图</span></figcaption></figure>
+          <div class="layer-grid">
+            <div class="layer"><div class="num">CAP 01</div><h3>电商直播识别</h3><p>识别商品售卖、带货、团购、服务推广等交易行为。</p></div>
+            <div class="layer"><div class="num">CAP 02</div><h3>主播身份识别</h3><p>识别真人/虚拟形象、才艺、装扮、教学等身份特征。</p></div>
+            <div class="layer"><div class="num">CAP 03</div><h3>语义理解</h3><p>理解财经、房产、教育、科技等内容领域与话题语义。</p></div>
+            <div class="layer"><div class="num">CAP 04</div><h3>本地生活服务</h3><p>识别景区门票、线下门店、餐饮团购等本地服务。</p></div>
+            <div class="layer"><div class="num">CAP 05</div><h3>非真人识别</h3><p>识别虚拟形象、宠物展示、科技软件、录播等非真人画面。</p></div>
+            <div class="layer"><div class="num">ORCHESTRATOR</div><h3>主 Agent 编排</h3><p>子 Agent 只输出结构化能力结论；主 Agent 负责路由、组合、规则决策与统一输出。</p></div>
+          </div>
+          <h3>电商直播识别：从能力内核到跨垂类组合</h3>
+          <p>电商能力继续拆成行为判定、商品品类、主播/场景、直播形态和展示方式；科技、时尚、美食、人文艺术等垂类，都可以通过这些信号与其他原子能力的排列组合完成判断。</p>
+          <figure class="evidence-frame"><img data-zoom src="../assets/boards/v5-ecommerce-atomic.svg" alt="电商直播识别原子能力拆解与垂类组合"><figcaption class="caption"><span>一个能力内核，组合覆盖多个垂类</span><span>原始矢量画板</span></figcaption></figure>
+        </section>
+
+        <section class="story-section" id="path" data-reveal>
+          <div class="story-no">05 / DELIVERY PATH</div><h2>调研与搭建方式一起变化</h2>
+          <div class="comparison">
+            <div class="compare-card legacy" style="--accent:var(--rose)"><div class="mode">BEFORE / 出差调研</div><h3>学习人审规则，找队列机会点</h3><p>需求机会大时能快速拿收益，但对真实业务与规则边界理解不深，解决方案停留在“for 队列”，容易治标不治本。</p></div>
+            <div class="compare-card native" style="--accent:var(--mint)"><div class="mode">NOW / 边界调研</div><h3>先用 Harness 找出边界 Case</h3><p>快速验证 Agent 能力与规则边界，带着具体 Case 找业务仲裁；把“为人写规则”转为“为 Agent 写规则”，输出 for 业务的流程级方案。</p></div>
+          </div>
+          <h3>Agent 搭建：从一垂类一条链，到主 Agent 调原子能力</h3>
+          <figure class="evidence-frame"><img data-zoom src="../assets/images/v5-old-workflow.png" alt="过去按垂类搭建的复杂 Workflow"><figcaption class="caption"><span>过去：每个垂类独立编排 Workflow</span><span>原始工作流截图</span></figcaption></figure>
+          <div class="callout"><strong>现在：</strong>搭建五类原子能力子 Agent，每个子 Agent 只产出“能力结论”这一类结构化信号；编排层只负责路由、组合、决策与统一输出。能力可以独立评测、独立版本管理，并被不同垂类复用。</div>
+        </section>
+
+        <section class="story-section" id="rebuild" data-reveal>
+          <div class="story-no">06 / OPERATING MODEL</div><h2>流程、规则、人机协作与迭代机制一起重构</h2>
+          <div class="process-flow">
+            <div class="process-step"><div class="num">01 / RULE</div><h3>规则结构化</h3><p>明确证据要求、判定边界与冲突优先级，而不是只给自然语言 SOP。</p></div>
+            <div class="process-step"><div class="num">02 / ROUTE</div><h3>按能力边界分流</h3><p>Case 不再按一级标签进垂类队列，而是按所需原子能力组合路由。</p></div>
+            <div class="process-step"><div class="num">03 / HIL</div><h3>人只做边界仲裁</h3><p>Agent 自动处理确定 Case，主动标记不确定 Case 与原因，人不再逐 Case 审核。</p></div>
+            <div class="process-step"><div class="num">04 / LOOP</div><h3>结构化回流</h3><p>边界感知 → 人工仲裁 → 规则修订 → PE/评测更新 → Harness 发布新版本。</p></div>
+            <div class="process-step"><div class="num">05 / REUSE</div><h3>能力注册与复用</h3><p>新垂类通过“能力组合 + 规则包”接入，不再从零新建 Agent。</p></div>
+          </div>
+          <table class="data-table">
+            <thead><tr><th>沉淀能力</th><th>具体内容</th><th>复用场景</th></tr></thead>
+            <tbody>
+              <tr><td>Harness 快速搭建</td><td>需求对齐 → 字段盘点 → agent.yaml → validate → save → run → eval → publish → 挂载数字员工 → Trace 回溯；用硬门控保证质量。</td><td>所有 TCS 审核 Agent 的搭建与迭代</td></tr>
+              <tr><td>Agent 边界感知</td><td>主动识别证据不足、规则冲突、垂类交叉、定义模糊，输出结论 + 边界类型 + Reasoning。</td><td>需要可靠人机协作的 Agent 系统</td></tr>
+              <tr><td>原子能力复用</td><td>五类能力独立建设、独立迭代、跨垂类编排；新垂类只配置能力组合与规则包。</td><td>直播、短视频、图文、评论等内容场景</td></tr>
+              <tr><td>规则演化闭环</td><td>边界 Case 回流 → 人工仲裁 → 规则修订点抽象 → PE 更新 → 评测集回归 → Harness 发布。</td><td>规则密集、持续变化的业务</td></tr>
+            </tbody>
+          </table>
+        </section>
+
+        <section class="story-section" id="outcome" data-reveal>
+          <div class="story-no">07 / OUTCOME</div><h2>把“24 套重复系统”变成“能力积木 + 质量飞轮”</h2>
+          <div class="result-grid">
+            <div class="result-card"><strong>24 → 5</strong><p>从 24 个垂类分别建设 Agent，转为 5 类原子能力子 Agent + 主 Agent 编排。</p></div>
+            <div class="result-card"><strong>New = Compose</strong><p>新垂类从“重新搭 Agent”转为“配置能力组合 + 垂类规则包”。</p></div>
+            <div class="result-card"><strong>Human = Boundary</strong><p>人工不再逐 Case 审核，只仲裁四类不确定边界并推动规则演化。</p></div>
+            <div class="result-card"><strong>Week → Day</strong><p>结构化回流接入 Harness Loop，让规则、PE 与评测集的迭代从周级缩短至天级。</p></div>
+          </div>
+          <p>这不是“让 Agent 替代人”，而是重新定义哪些任务交给 Agent、哪些信息需要被结构化、哪些边界必须由人仲裁，再让每次仲裁都成为下一轮系统能力的训练数据。</p>
+        </section>
+
+        <a class="next-project" href="kongkong-harness.html"><div><span>PREVIOUS PROJECT</span><h2>Kongkong Harness</h2></div><span class="button button-primary">回到框架项目 <span class="arrow">→</span></span></a>
+      </article>
+    </div>
+  </main>
+  <dialog class="lightbox"><button class="lightbox-close" aria-label="关闭">×</button><img alt="放大查看"></dialog>
+  <script src="../assets/app.js"></script>
+</body>
+</html>

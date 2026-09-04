@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#07080c">
+  <meta name="description" content="Kongkong Harness：基于 TCS CLI 的 Agent 工程化搭建与持续优化框架，由孔琳凯发起并搭建。">
+  <meta property="og:title" content="Kongkong Harness｜孔琳凯项目档案">
+  <meta property="og:description" content="从需求、Skill、Workflow、评测到发布门禁，让 Agent 稳定交付并持续进化。">
+  <title>Kongkong Harness｜孔琳凯项目档案</title>
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/styles.css">
+</head>
+<body>
+  <div class="progress" aria-hidden="true"></div><div class="noise" aria-hidden="true"></div><canvas class="page-field" aria-hidden="true"></canvas>
+  <div class="nav-wrap shell"><nav class="nav" aria-label="主导航"><a class="brand" href="../index.html"><span class="brand-mark"></span><span>KAI / AGENT SYSTEMS</span></a><div class="nav-links"><a href="../index.html#projects">全部项目</a><a href="v5-ai-native.html">V5 AI Native</a><a class="nav-cta" href="../assets/Kong-Linkai-FDE-Resume.pdf" download>下载简历</a></div></nav></div>
+
+  <main>
+    <header class="project-hero shell">
+      <div class="eyebrow" data-reveal>Project 01 · Self Initiated · Agent Infrastructure</div>
+      <h1 data-reveal>Kongkong<br><span class="gradient">Harness</span></h1>
+      <p class="hero-lead" data-reveal>一套面向零基础同学的 Agent 工程化搭建与模型运营框架：支持从需求分析、方案设计、Workflow 搭建，到批量测试、Badcase 归因、发布门禁和持续优化的完整交付闭环。</p>
+      <div class="project-metrics" data-reveal>
+        <div class="metric"><strong>3d→1.5h</strong><span>端到端交付周期</span></div>
+        <div class="metric"><strong>2.7w</strong><span>一次处理 Case 数</span></div>
+        <div class="metric"><strong>100%</strong><span>准确率</span></div>
+        <div class="metric"><strong>98%</strong><span>召回率</span></div>
+      </div>
+    </header>
+
+    <div class="shell project-layout">
+      <aside class="project-toc" aria-label="项目目录">
+        <span class="toc-title">PROJECT INDEX</span>
+        <a href="#background">01 背景</a><a href="#scenario">02 场景</a><a href="#framework">03 框架</a><a href="#architecture">04 架构</a><a href="#business">05 业务指南</a><a href="#model">06 模型 BP</a><a href="#results">07 成果</a>
+      </aside>
+
+      <article class="project-content">
+        <section class="story-section" id="background" data-reveal>
+          <div class="story-no">01 / WHY</div><h2>先解决“不敢用、不会用、用不稳”</h2>
+          <p>在 TCS 自动审核场景中，Agent 交付横跨队列、模板、数据送审、插件、Workflow、评测与发布。业务同学把大量时间花在配置和送审上，模型运营则被分散的工具入口、插件接入、Badcase 归因与 PE 调优拖慢。</p>
+          <div class="callout"><strong>调研发现：</strong>约 80% 的业务和模型运营同学没有使用 TCS CLI；剩余 20% 即使用了，也因缺少统一规范、版本管理和验证协议，产出效果差异很大。</div>
+          <div class="comparison">
+            <div class="compare-card legacy" style="--accent:var(--rose)"><div class="mode">BUSINESS SIDE</div><h3>CLI 门槛感</h3><p>认为工具需要很强的技术背景，不敢上手；队列、模板、送审仍依赖重复人工操作。</p></div>
+            <div class="compare-card legacy" style="--accent:var(--rose)"><div class="mode">MODEL OPS SIDE</div><h3>手工搭建惯性</h3><p>难以相信“Agent 搭出来的 Agent”，仍依赖个人 PE 经验，交付不可复现、不可交接。</p></div>
+          </div>
+          <p>Kongkong Harness 的目标不是再造一个平台，而是把现有平台能力组织成一套可复制、可验证、可持续优化的标准工程流程，让 Codex 作为唯一内核完成跨平台操作与证据沉淀。</p>
+        </section>
+
+        <section class="story-section" id="scenario" data-reveal>
+          <div class="story-no">02 / WHERE IT WORKS</div><h2>新建交付 + 存量优化</h2>
+          <div class="result-grid">
+            <div class="result-card"><strong>1.5 小时</strong><p>娱乐团播违规 PK 话术摸底：2.7 万数据、3 天交付要求，完成队列、模板到数字员工端到端交付；100% 准确率、98% 召回率，节省约 90 人天。</p></div>
+            <div class="result-card"><strong>30 分钟</strong><p>同类钓鱼话术场景完成 Agent 搭建与批量测试，处理 2.4 万条数据，节省约 30 人天。</p></div>
+            <div class="result-card"><strong>2–3 周 → 1 天</strong><p>可颂机位挂载：模型基座迭代导致指标下降，Harness 驱动优化后精确率达到 93%。</p></div>
+            <div class="result-card"><strong>33% → 57%</strong><p>在一天的受控优化中提升过滤比例，让“模型更准”和“自动处理更多”同时进入经营指标。</p></div>
+          </div>
+        </section>
+
+        <section class="story-section" id="framework" data-reveal>
+          <div class="story-no">03 / THE MODEL</div><h2>PE → Harness → Loop</h2>
+          <p>我用一个更容易理解的类比，把 Agent 的能力演进拆成三层：PE 像出考题，Harness 像标准化考场与阅卷系统，Loop 则是刷题、改卷、讲错题、再刷题的学习循环。</p>
+          <figure class="evidence-frame"><img data-zoom src="../assets/images/harness-evolution.png" alt="Agent 能力从 PE、Harness 到 Loop 的演进图"><figcaption class="caption"><span>Agent 能力演进：从个人 Prompt 经验到工程系统与数据闭环</span><span>原始项目图</span></figcaption></figure>
+          <div class="process-flow">
+            <div class="process-step"><div class="num">1.0 / PE</div><h3>模型怎么理解规则</h3><p>把审核规则翻译成可执行、可验证的指令，效果高度依赖个人经验。</p></div>
+            <div class="process-step"><div class="num">2.0 / HARNESS</div><h3>Agent 怎么稳定交付</h3><p>把队列、模板、插件、Workflow、测试、证据和版本纳入统一流程。</p></div>
+            <div class="process-step"><div class="num">3.0 / LOOP</div><h3>系统怎么持续变好</h3><p>基于人工 GT 与 Badcase 执行评测、归因、优化、回归和质量门禁。</p></div>
+          </div>
+        </section>
+
+        <section class="story-section" id="architecture" data-reveal>
+          <div class="story-no">04 / ARCHITECTURE</div><h2>七层架构，把一次搭建变成完整交付</h2>
+          <div class="callout"><strong>一句话架构：</strong>通过业务需求分析、方案设计选型、规则结构化、PE 翻译、Workflow 编排、工程化管理、Loop 质量反馈七层架构，将 TCS 自动审核升级为可复现、可验证、可交付、可持续优化的模型运营工程体系。</div>
+          <figure class="evidence-frame"><img data-zoom src="../assets/images/harness-seven-layer-architecture.png" alt="Kongkong Harness 七层总体架构"><figcaption class="caption"><span>Kongkong Harness 总体架构</span><span>7 Layers</span></figcaption></figure>
+          <div class="layer-grid">
+            <div class="layer"><div class="num">LAYER 01</div><h3>业务需求层</h3><p>从自然语言需求中澄清审核对象、输入数据、风险类型、目标指标与交付边界。</p></div>
+            <div class="layer"><div class="num">LAYER 02</div><h3>方案设计与选型</h3><p>在纯 PE、代码过滤、知识库增强、ASR/图像/视频多模态或混合编排之间选择路径。</p></div>
+            <div class="layer"><div class="num">LAYER 03</div><h3>业务规则层</h3><p>把模糊口径拆成 Goodcase、Badcase、边界样例和明确的优先级。</p></div>
+            <div class="layer"><div class="num">LAYER 04</div><h3>PE 规则翻译层</h3><p>控制 Prompt 的结构和长度，把规则翻译为简短、精炼、可执行的模型指令。</p></div>
+            <div class="layer"><div class="num">LAYER 05</div><h3>Workflow 执行层</h3><p>组装插件、代码、知识库、LLM 与格式化节点，形成可运行的审核链路。</p></div>
+            <div class="layer"><div class="num">LAYER 06</div><h3>Harness 工程管理层</h3><p>统一资源、候选版本、测试结果、Trace 与证据，使修改可追溯、可回滚、可交接。</p></div>
+            <div class="layer"><div class="num">LAYER 07</div><h3>Loop 质量反馈层</h3><p>让 Agent 自动完成评测、归因、单变量优化与回归，质量不足就不进入发布。</p></div>
+          </div>
+          <h3>一次用户输入的端到端生命周期</h3>
+          <p>当用户说“我有一个新的 TCS 自动审核需求，帮我搭建并验证一个 Agent”，框架不会直接搭 Workflow，而是先需求审计与架构选型；执行后用单 Case、批量测试、Trace 和指标验证；问题再按来源回流到规则、PE、Workflow 或 Harness 层。</p>
+          <figure class="evidence-frame"><img data-zoom src="../assets/boards/harness-request-lifecycle.svg" alt="Kongkong Harness 一次用户输入的端到端生命周期"><figcaption class="caption"><span>需求识别 → Skill 路由 → 构建与 Loop → 发布门禁</span><span>原始矢量画板</span></figcaption></figure>
+
+          <h3>工程目录：让上下文与证据成为系统资产</h3>
+          <pre class="code-tree">kongkong-harness/
+├── AGENTS.md              # 主规则：流程、目录、门禁、候选版本契约
+├── CLAUDE.md              # Claude Code 兼容入口，共享同一套协议
+├── USER.md                # 操作者角色、默认策略、负责范围
+├── MEMORY.md              # 已验证的平台经验与约束，不存凭据
+├── skills/
+│   ├── tcs/               # 队列、任务、数字员工、Graph、评测、发布 SOP
+│   ├── jimu/              # 字段契约、模板读取、编辑与部署约束
+│   ├── badcase-analysis/  # 坏例分桶、证据切片、回归样本沉淀
+│   ├── pe-attribution/    # PE 根因、责任节点与单变量修改假设
+│   ├── optimization-loop/ # 基线、候选、测试、评测、下一轮决策
+│   └── release-gate/      # 发布前证据审计、审批与写操作门禁
+├── capabilities/          # 可复用原子能力包与开发模板
+├── projects/              # TCS 资源导出物、候选与优化版本库
+└── docs/                  # 架构、指南与中间产物</pre>
+        </section>
+
+        <section class="story-section" id="business" data-reveal>
+          <div class="story-no">05 / FOR BUSINESS</div><h2>业务同学只表达目标，Agent 完成平台操作</h2>
+          <p>业务侧的关键不是学习一套复杂命令，而是用自然语言提出任务，Harness 负责把目标翻译为安全、可核验的 TCS 操作。</p>
+          <div class="step-gallery">
+            <div class="gallery-step"><div class="gallery-copy"><span class="step-id">STEP 01</span><h3>新建自动审核队列</h3><p>Agent 读取项目上下文、创建队列并回传可核验的资源信息。</p></div><div class="gallery-media"><figure class="evidence-frame"><img data-zoom src="../assets/images/harness-create-queue-dialog.png" alt="通过自然语言让 Agent 新建自动审核队列"><figcaption class="caption"><span>自然语言任务与执行轨迹</span><span>Evidence 01</span></figcaption></figure><figure class="evidence-frame"><img data-zoom src="../assets/images/harness-queue-result.png" alt="新建队列后的资源信息"><figcaption class="caption"><span>队列创建结果与资源信息</span><span>Evidence 02</span></figcaption></figure></div></div>
+            <div class="gallery-step"><div class="gallery-copy"><span class="step-id">STEP 02</span><h3>按送审数据创建积木模板</h3><p>从真实数据结构出发生成审核模板，避免凭空猜字段。</p></div><div class="gallery-media"><figure class="evidence-frame"><img data-zoom src="../assets/images/harness-jimu-template.png" alt="依据送审数据创建积木审核模板"><figcaption class="caption"><span>Jimu 模板与审核字段</span><span>Evidence 03</span></figcaption></figure></div></div>
+            <div class="gallery-step"><div class="gallery-copy"><span class="step-id">STEP 03</span><h3>激活、送审、核验</h3><p>激活队列并批量送审，输出成功/失败明细，再到 TCS 查看真实任务。</p></div><div class="gallery-media"><div class="evidence-grid"><figure class="evidence-frame"><img data-zoom src="../assets/images/harness-submit-dialog.png" alt="激活队列并发起数据送审"><figcaption class="caption"><span>送审指令</span><span>Evidence 04</span></figcaption></figure><figure class="evidence-frame"><img data-zoom src="../assets/images/harness-submit-result.png" alt="数据送审完成结果"><figcaption class="caption"><span>送审回执</span><span>Evidence 05</span></figcaption></figure></div><figure class="evidence-frame"><img data-zoom src="../assets/images/harness-tcs-queue-view.png" alt="在 TCS 查看队列中的真实任务"><figcaption class="caption"><span>TCS 任务列表核验</span><span>Evidence 06</span></figcaption></figure></div></div>
+          </div>
+        </section>
+
+        <section class="story-section" id="model" data-reveal>
+          <div class="story-no">06 / FOR MODEL OPS</div><h2>Agent 搭 Agent，Agent 评 Agent</h2>
+          <p>模型运营侧从“新建一个空 Agent”开始，Harness 审计规则、字段、插件授权与输出契约，构建候选 Workflow；单 Case 成功后进入批量评测与人工质检，不满足门禁则回流继续迭代。</p>
+          <div class="step-gallery">
+            <div class="gallery-step"><div class="gallery-copy"><span class="step-id">BUILD</span><h3>建立 Agent 与版本档案</h3><p>创建数字员工、记录资源 ID、链接、任务与候选版本，使过程可追溯。</p></div><div class="gallery-media"><div class="evidence-grid"><figure class="evidence-frame"><img data-zoom src="../assets/images/harness-new-agent.png" alt="新建数字员工 Agent"><figcaption class="caption"><span>空白 Workflow</span><span>Build 01</span></figcaption></figure><figure class="evidence-frame"><img data-zoom src="../assets/images/harness-agent-json.png" alt="Agent 资源与版本 JSON"><figcaption class="caption"><span>Agent 版本档案</span><span>Build 02</span></figcaption></figure></div><figure class="evidence-frame"><img data-zoom src="../assets/images/harness-pe-question.png" alt="Agent 在搭建前澄清输出契约"><figcaption class="caption"><span>先问清输出契约，再执行</span><span>Build 03</span></figcaption></figure></div></div>
+            <div class="gallery-step"><div class="gallery-copy"><span class="step-id">REPAIR</span><h3>授权受阻时，换路径而不是硬猜</h3><p>识别插件授权问题，复用已有合法 Workflow，把平台约束转化为候选版本的工程方案。</p></div><div class="gallery-media"><figure class="evidence-frame"><img data-zoom src="../assets/images/harness-plugin-auth.png" alt="插件 Graph 授权校验失败"><figcaption class="caption"><span>授权问题定位</span><span>Repair 01</span></figcaption></figure><div class="evidence-grid"><figure class="evidence-frame"><img data-zoom src="../assets/images/harness-plugin-workflow.png" alt="复用已有插件的工作流"><figcaption class="caption"><span>复用合法插件链路</span><span>Repair 02</span></figcaption></figure><figure class="evidence-frame"><img data-zoom src="../assets/images/harness-candidate-workflow.png" alt="候选工作流版本"><figcaption class="caption"><span>生成候选 Workflow</span><span>Repair 03</span></figcaption></figure></div><figure class="evidence-frame"><img data-zoom src="../assets/images/harness-import-json-effect.png" alt="导入 JSON 后的 Workflow"><figcaption class="caption"><span>导入后的真实链路</span><span>Repair 04</span></figcaption></figure></div></div>
+            <div class="gallery-step"><div class="gallery-copy"><span class="step-id">VALIDATE</span><h3>单 Case：从失败证据到自修复</h3><p>执行任务、抓取 Trace、定位责任节点，基于最小修改修复 Workflow，再回归同一 Case。</p></div><div class="gallery-media"><figure class="evidence-frame"><img data-zoom src="../assets/images/harness-single-case-run.png" alt="触发单 Case 测试"><figcaption class="caption"><span>真实任务与测试执行</span><span>Validate 01</span></figcaption></figure><div class="evidence-grid"><figure class="evidence-frame"><img data-zoom src="../assets/images/harness-error-attribution.png" alt="通过 Trace 定位节点错误"><figcaption class="caption"><span>失败归因：责任节点与错误证据</span><span>Validate 02</span></figcaption></figure><figure class="evidence-frame"><img data-zoom src="../assets/images/harness-self-repair.png" alt="Agent 自主修复 Workflow"><figcaption class="caption"><span>最小改动与自修复</span><span>Validate 03</span></figcaption></figure></div></div></div>
+            <div class="gallery-step"><div class="gallery-copy"><span class="step-id">EVALUATE</span><h3>成功只是进入批量评测的起点</h3><p>全节点成功、抽帧正常、输出契约通过后，冻结基线并进行批量模拟、指标计算与 Badcase 清单沉淀。</p></div><div class="gallery-media"><div class="evidence-grid"><figure class="evidence-frame"><img data-zoom src="../assets/images/harness-test-result.png" alt="单 Case 测试成功的完整验证结论"><figcaption class="caption"><span>单 Case 验证结论</span><span>Evaluate 01</span></figcaption></figure><figure class="evidence-frame"><img data-zoom src="../assets/images/harness-task-success.png" alt="线上任务成功回执"><figcaption class="caption"><span>真实任务成功回执</span><span>Evaluate 02</span></figcaption></figure></div><figure class="evidence-frame"><img data-zoom src="../assets/images/harness-batch-loop.png" alt="批量测试与本地 Loop 结果"><figcaption class="caption"><span>批量结果、指标、Loop 报告与人工复核清单</span><span>Evaluate 03</span></figcaption></figure></div></div>
+          </div>
+          <div class="callout"><strong>发布门禁：</strong>初版效果不足时，以人工质检 GT 为基准执行 Badcase 复盘、归因与单变量优化；先提交修改方案，确认后生成候选版本，再回归。只有达到约定准确率、召回率与风险要求，才允许发布。</div>
+        </section>
+
+        <section class="story-section" id="results" data-reveal>
+          <div class="story-no">07 / OUTCOME</div><h2>从“个人会用工具”到“团队可复制交付”</h2>
+          <div class="result-grid">
+            <div class="result-card"><strong>Agent 搭 Agent</strong><p>需求审计、资源创建、Workflow 构建与修复由 Agent 执行，平台经验沉淀为 Skills 与契约。</p></div>
+            <div class="result-card"><strong>Agent 评 Agent</strong><p>规则/API 校验、Judge、Trace 与人工 GT 共同形成可解释的质量证据。</p></div>
+            <div class="result-card"><strong>Agent 迭代 Agent</strong><p>Badcase 归因后只改一个可解释变量，回归通过才推进版本。</p></div>
+            <div class="result-card"><strong>Evidence First</strong><p>每次写操作、候选版本和发布决定都有真实资源、Trace、指标或回执支撑。</p></div>
+          </div>
+          <p>这个项目最终回答的是一个组织问题：怎样把少数人的 Agent 实战经验，转化为新人也能使用、团队能够审计、业务敢于上线的交付系统。</p>
+        </section>
+
+        <a class="next-project" href="v5-ai-native.html"><div><span>NEXT PROJECT</span><h2>V5 AI Native</h2></div><span class="button button-primary">继续阅读 <span class="arrow">→</span></span></a>
+      </article>
+    </div>
+  </main>
+
+  <dialog class="lightbox"><button class="lightbox-close" aria-label="关闭">×</button><img alt="放大查看"></dialog>
+  <script src="../assets/app.js"></script>
+</body>
+</html>
