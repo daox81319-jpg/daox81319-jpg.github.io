@@ -7,3 +7,5 @@
 - V5 AI Native：多模态审核的原子能力与 Multi-Agent 编排
 
 纯静态 HTML / CSS / JavaScript，可直接通过 GitHub Pages 发布。
+
+展示字体使用 [得意黑](https://github.com/atelier-anchor/smiley-sans) 与 [Bricolage Grotesque](https://github.com/ateliertriay/bricolage)，均按 SIL Open Font License 1.1 使用。
