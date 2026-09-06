@@ -50,11 +50,21 @@
   const dialog = document.querySelector('.lightbox');
   const dialogImage = dialog?.querySelector('img');
   document.querySelectorAll('[data-zoom]').forEach((image) => {
-    image.addEventListener('click', () => {
+    image.tabIndex = 0;
+    image.setAttribute('role', 'button');
+    image.setAttribute('aria-label', `放大查看：${image.alt}`);
+    const openImage = () => {
       if (!dialog || !dialogImage) return;
       dialogImage.src = image.currentSrc || image.src;
       dialogImage.alt = image.alt;
       dialog.showModal();
+    };
+    image.addEventListener('click', openImage);
+    image.addEventListener('keydown', (event) => {
+      if (event.key === 'Enter' || event.key === ' ') {
+        event.preventDefault();
+        openImage();
+      }
     });
   });
   dialog?.querySelector('.lightbox-close')?.addEventListener('click', () => dialog.close());
