@@ -38,6 +38,11 @@ for section in ("capabilities", "projects", "experience"):
         errors.append(f"index.html: missing required section {section}")
 if "data-question" in homepage or "decision-options" in homepage:
     errors.append("index.html: removed interview/decision UI is still present")
+if 'class="project reveal"' in homepage or "visual-orbit" in homepage or "scan-line" in homepage:
+    errors.append("index.html: project cards must remain static and unobscured")
+for required_copy in ("降低万 Case 成本", "AI 工具提效", "评测底座", "核心成果"):
+    if required_copy not in homepage:
+        errors.append(f"index.html: incomplete work experience, missing {required_copy}")
 for path, page in pages.items():
     errors.extend(f"{path.relative_to(ROOT)}: {item}" for item in page.errors)
     if page.h1s != 1:
