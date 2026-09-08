@@ -3,7 +3,7 @@ from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import unquote, urlsplit
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(__file__).resolve().parents[1] / "dist"
 
 
 class Page(HTMLParser):
@@ -33,14 +33,10 @@ class Page(HTMLParser):
 pages = {path: Page(path.read_text()) for path in ROOT.rglob("*.html")}
 errors = []
 homepage = (ROOT / "index.html").read_text()
-for section in ("capabilities", "projects", "experience"):
+for section in ("world", "projects"):
     if f'id="{section}"' not in homepage:
         errors.append(f"index.html: missing required section {section}")
-if "data-question" in homepage or "decision-options" in homepage:
-    errors.append("index.html: removed interview/decision UI is still present")
-if 'class="project reveal"' in homepage or "visual-orbit" in homepage or "scan-line" in homepage:
-    errors.append("index.html: project cards must remain static and unobscured")
-for required_copy in ("降低万 Case 成本", "AI 工具提效", "评测底座", "核心成果"):
+for required_copy in ("进入世界", "30 秒看懂我", "Kongkong Harness", "Agent Evaluation"):
     if required_copy not in homepage:
         errors.append(f"index.html: incomplete work experience, missing {required_copy}")
 for path, page in pages.items():

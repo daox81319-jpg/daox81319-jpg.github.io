@@ -1,0 +1,50 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync,existsSync} from 'node:fs';
+import {resolve} from 'node:path';
+import {profile,projects,zones,experience,metrics,evaluationSteps} from '../src/content.js';
+import {landing,resume,projectPage,credits} from '../src/render.js';
+
+test('one shared public content model covers the world, resume and project archive',()=>{
+  assert.equal(zones.length,7);
+  assert.equal(experience.length,2);
+  assert.equal(projects.length,8);
+  assert.equal(new Set(projects.map(p=>p.id)).size,projects.length);
+  for(const p of projects){assert.ok(p.summary&&p.responsibility&&p.outcome);assert.ok(projectPage(p.id).includes(p.title));assert.ok(resume().includes(p.title));}
+  assert.equal(projects.filter(p=>p.category==='SIDE QUEST').length,3);
+});
+test('evaluation sequence is explicit and does not invent a custom platform',()=>{
+  assert.deepEqual(evaluationSteps.map(s=>s[0]),['Dataset','Agent Run','DeepEval','Badcase','Regression Gate','Gray Release']);
+  const all=[landing(),resume(),credits(),...projects.map(p=>projectPage(p.id))].join('');
+  assert.doesNotMatch(all,/nodesk-trace|Ragas|Langfuse|tel:|\b1[3-9]\d{9}\b/i);
+  assert.match(projectPage('v5-ai-native'),/试点/);
+  assert.match(projectPage('automatic-audit'),/已落地/);
+});
+test('resume is complete HTML without relying on client-side rendering',()=>{
+  const html=resume();
+  for(const id of ['about','desktop','projects','capabilities','evidence','experience','contact'])assert.ok(html.includes(`id="${id}"`));
+  for(const company of ['字节跳动','NodeskAI'])assert.ok(html.includes(company));
+  for(const m of metrics)assert.ok(html.includes(m.value));
+  assert.ok(html.includes(profile.email)&&html.includes(profile.pdf));
+  assert.equal((html.match(/<h1\b/g)||[]).length,1);
+});
+test('evidence exists and personal side projects link to their verified public repositories',()=>{
+  for(const p of projects){for(const [url,alt] of p.images){assert.ok(existsSync(resolve('.'+url)),url);assert.ok(alt.length>3);}}
+  assert.ok(projects.find(p=>p.id==='fitme').repo.endsWith('/fitme'));
+  assert.ok(projects.find(p=>p.id==='jianghu').repo.endsWith('/jianghu-verdict'));
+  assert.ok(projects.find(p=>p.id==='future-home').repo.endsWith('/future-home-villa'));
+});
+test('landing keeps independent 2D entry, world controls and fallback',()=>{
+  const html=landing();
+  for(const id of ['enter-world','world-canvas','world-fallback','garage-open','map-toggle','reset-car','sound-toggle','quality','interact'])assert.ok(html.includes(`id="${id}"`));
+  assert.match(html,/<noscript>/);
+  assert.match(html,/30 秒看懂我/);
+  assert.match(html,/data-control="ArrowUp"/);
+  assert.match(html,/声音 关/);
+});
+test('built routes are static and the /resume alias is identical',()=>{
+  const direct=readFileSync('dist/resume.html','utf8');
+  assert.equal(direct,readFileSync('dist/resume/index.html','utf8'));
+  for(const p of projects){const html=readFileSync(`dist/projects/${p.id}.html`,'utf8');assert.ok(html.includes(p.title));assert.ok(!html.includes('<!--PAGE-->'));}
+  assert.ok(!readFileSync('dist/index.html','utf8').includes('<!--PAGE-->'));
+});
