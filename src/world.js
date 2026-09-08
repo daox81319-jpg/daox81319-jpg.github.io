@@ -94,6 +94,10 @@ export async function createWorld(canvas, events) {
     lastUi = 0;
   let speed = 0,
     steer = 0,
+    lastThrottle = 0,
+    stuckTime = 0,
+    recoveryTime = 0,
+    recoveryTurn = 1,
     quality = "auto",
     raceIndex = -1,
     autoLow = mobile,
@@ -161,10 +165,17 @@ export async function createWorld(canvas, events) {
     body.setLinvel({ x: 0, y: 0, z: 0 }, true);
     yaw = 0;
     speed = 0;
+    stuckTime = 0;
+    recoveryTime = 0;
     keys.clear();
     car.position.set(point.x, 0.7, point.z);
     rotation.setFromAxisAngle(new THREE.Vector3(0, 1, 0), yaw);
     body.setRotation(rotation, true);
+    canvas.dataset.x = point.x.toFixed(2);
+    canvas.dataset.z = point.z.toFixed(2);
+    canvas.dataset.heading = yaw.toFixed(3);
+    canvas.dataset.speed = "0.00";
+    events.onPosition(point.x, point.z, 0, yaw, 0);
     if (exploring) {
       cameraTarget.set(point.x, 0, point.z - 2);
       camera.position.copy(cameraTarget).add(followOffset);
@@ -224,6 +235,8 @@ export async function createWorld(canvas, events) {
         "ArrowLeft",
         "ArrowRight",
         "Space",
+        "ShiftLeft",
+        "ShiftRight",
       ].includes(e.code)
     ) {
       e.preventDefault();
@@ -234,27 +247,80 @@ export async function createWorld(canvas, events) {
   window.addEventListener("keyup", (e) => keyEvent(e, false));
   window.addEventListener("blur", () => keys.clear());
   const held = (...list) => list.some((k) => keys.has(k));
+  function hitsObstacle(x, z, obstacle, padding = 0.9) {
+    const dx = x - obstacle.x,
+      dz = z - obstacle.z,
+      cos = Math.cos(obstacle.yaw || 0),
+      sin = Math.sin(obstacle.yaw || 0),
+      localX = dx * cos - dz * sin,
+      localZ = dx * sin + dz * cos;
+    return (
+      Math.abs(localX) < obstacle.w / 2 + padding &&
+      Math.abs(localZ) < obstacle.d / 2 + padding
+    );
+  }
+  function obstacleScore(position, candidate, reach) {
+    let score = 0;
+    for (let distance = 1.5; distance <= reach; distance += 0.75) {
+      const angle = yaw + candidate * 0.9 * (distance / reach);
+      const x = position.x - Math.sin(angle) * distance;
+      const z = position.z - Math.cos(angle) * distance;
+      if (obstacles.some((obstacle) => hitsObstacle(x, z, obstacle)))
+        score += reach - distance + 1;
+    }
+    return score;
+  }
   function simulate(dt) {
-    const throttle =
+    const requestedThrottle =
       Number(held("KeyW", "ArrowUp")) - Number(held("KeyS", "ArrowDown"));
-    const turn =
+    const requestedTurn =
       Number(held("KeyA", "ArrowLeft")) - Number(held("KeyD", "ArrowRight"));
     const brake = held("Space");
+    const boost = held("ShiftLeft", "ShiftRight");
     const vel = body.linvel();
     const fx = -Math.sin(yaw),
       fz = -Math.cos(yaw),
       forwardSpeed = vel.x * fx + vel.z * fz;
+    const position = body.translation();
+    let throttle = requestedThrottle,
+      turn = requestedTurn,
+      assisted = false;
+    if (recoveryTime > 0) {
+      recoveryTime -= dt;
+      throttle = -1;
+      turn = recoveryTurn;
+      assisted = true;
+    } else if (requestedThrottle > 0 && !requestedTurn && speed > 1.2) {
+      const reach = Math.min(12, 8 + speed * 0.25);
+      if (obstacleScore(position, 0, reach) > 0) {
+        const left = obstacleScore(position, 1, reach);
+        const right = obstacleScore(position, -1, reach);
+        turn = left <= right ? 1 : -1;
+        assisted = true;
+      }
+    }
     let next = forwardSpeed;
-    if (throttle) next += throttle * 10.5 * dt;
-    else next *= Math.exp(-2.6 * dt);
-    if (brake) next *= Math.exp(-12 * dt);
-    next = THREE.MathUtils.clamp(next, -5.4, 13.3);
-    steer = THREE.MathUtils.damp(steer, turn, 10, dt);
-    yaw += steer * 2.2 * Math.min(Math.abs(next) / 5, 1) * Math.sign(next) * dt;
+    if (throttle)
+      next += throttle * (throttle > 0 ? (boost ? 56 : 38) : 34) * dt;
+    else next *= Math.exp(-2.2 * dt);
+    if (brake) next *= Math.exp(-15 * dt);
+    next = THREE.MathUtils.clamp(next, -7.2, boost ? 24 : 18);
+    steer = THREE.MathUtils.damp(steer, turn, 12, dt);
+    const steeringGrip = Math.max(
+      Math.min(Math.abs(next) / 2.5, 1),
+      throttle ? 0.25 : 0,
+    );
+    const steeringRate = 2.7 - Math.min(Math.abs(next) / 24, 1) * 0.9;
+    yaw +=
+      steer *
+      steeringRate *
+      steeringGrip *
+      Math.sign(next || throttle) *
+      dt;
     rotation.setFromAxisAngle(THREE.Object3D.DEFAULT_UP, yaw);
     body.setRotation(rotation, true);
     // Lateral grip preserves contact response instead of teleporting through obstacles.
-    const blend = 1 - Math.exp(-12 * dt),
+    const blend = 1 - Math.exp(-24 * dt),
       nx = -Math.sin(yaw),
       nz = -Math.cos(yaw);
     body.setLinvel(
@@ -268,6 +334,22 @@ export async function createWorld(canvas, events) {
     physics.step();
     const pos = body.translation();
     speed = Math.hypot(body.linvel().x, body.linvel().z);
+    lastThrottle = throttle;
+    if (
+      requestedThrottle > 0 &&
+      !brake &&
+      speed < 0.42 &&
+      recoveryTime <= 0
+    )
+      stuckTime += dt;
+    else stuckTime = 0;
+    if (stuckTime > 0.7) {
+      recoveryTime = 0.62;
+      recoveryTurn = Math.sin(pos.x * 1.7 + pos.z) >= 0 ? 1 : -1;
+      stuckTime = 0;
+      events.onAssist?.();
+    }
+    canvas.dataset.assist = assisted ? "active" : "idle";
     car.position.set(pos.x, 0.7, pos.z);
     car.rotation.y = yaw;
     scenery.updateCar(speed, steer, forwardSpeed, dt, throttle);
@@ -355,7 +437,7 @@ export async function createWorld(canvas, events) {
     if (now - lastUi > 130) {
       if (exploring) {
         checkNear();
-        events.onPosition(p.x, p.z, speed);
+        events.onPosition(p.x, p.z, speed, yaw, lastThrottle);
       }
       canvas.dataset.x = p.x.toFixed(2);
       canvas.dataset.z = p.z.toFixed(2);

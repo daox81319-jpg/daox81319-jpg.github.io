@@ -1,4 +1,5 @@
 import { gsap } from "gsap";
+import { createSound } from "./sound.js";
 import {
   profile,
   projects,
@@ -120,7 +121,16 @@ if ($("#world-canvas")) {
     sound,
     toastTimer,
     lastOpener;
+  let musicWanted = safeRead("kai-world-music", true);
   const dialog = $("#project-dialog");
+  function updateSoundButton(enabled) {
+    $("#sound-toggle").textContent = "音乐 " + (enabled ? "开" : "关");
+    $("#sound-toggle").setAttribute("aria-pressed", String(enabled));
+    $("#sound-toggle").title = enabled
+      ? "关闭背景音乐与引擎声"
+      : "开启背景音乐与引擎声";
+  }
+  updateSoundButton(false);
   function toast(message) {
     const el = $("#world-toast");
     el.textContent = message;
@@ -155,8 +165,10 @@ if ($("#world-canvas")) {
   }
   function setMap(open) {
     $("#island-map").hidden = !open;
+    $("#world-ui").classList.toggle("map-open", open);
     $("#map-toggle").setAttribute("aria-expanded", String(open));
     world?.setPaused(open || dialog.open);
+    if (open) sound?.setDrive(0, 0);
     if (open) $("#map-close").focus();
   }
   function onNear(id) {
@@ -171,14 +183,17 @@ if ($("#world-canvas")) {
         const { createWorld } = await import("./world.js");
         world = await createWorld($("#world-canvas"), {
           onNear,
-          onPosition: (x, z, speed) => {
+          onPosition: (x, z, speed, yaw, throttle) => {
             $("#speed-value").textContent = String(
               Math.round(speed * 3.6),
             ).padStart(2, "0");
             const car = $("#map-car");
-            car.style.left = ((x + 42) / 84) * 100 + "%";
-            car.style.top = ((z + 40) / 84) * 100 + "%";
+            car.style.left = Math.max(4, Math.min(96, ((x + 42) / 84) * 100)) + "%";
+            car.style.top = Math.max(4, Math.min(96, ((z + 40) / 84) * 100)) + "%";
+            car.style.transform = `translate(-50%,-50%) rotate(${-yaw}rad)`;
+            sound?.setDrive(speed, throttle);
           },
+          onAssist: () => toast("辅助驾驶：检测到卡住，正在自动倒车脱困。"),
           onCheckpoint: (index) => {
             $("#race-progress").value = index;
             if (index < 6) {
@@ -220,6 +235,12 @@ if ($("#world-canvas")) {
   }
   async function enter() {
     enterButton.disabled = true;
+    if (!sound) sound = createSound();
+    if (musicWanted) {
+      if (sound.isEnabled()) sound.resume();
+      else sound.enable();
+      updateSoundButton(true);
+    }
     const ready = await start();
     enterButton.disabled = false;
     if (!ready) {
@@ -233,6 +254,7 @@ if ($("#world-canvas")) {
     world.setExploring(true);
     window.scrollTo(0, 0);
     $("#leave-world").focus();
+    if (musicWanted) toast("♫ 小岛音乐与动态引擎声已开启，可在右上角关闭。");
     if (reduceMotion) toast("已开启低动态体验；驾驶由你控制，镜头不自动巡游。");
   }
   function leave() {
@@ -243,6 +265,7 @@ if ($("#world-canvas")) {
     $("#world-ui").hidden = true;
     $("#race-hud").hidden = true;
     setMap(false);
+    sound?.suspend();
     enterButton.focus();
   }
   enterButton.addEventListener("click", enter);
@@ -276,13 +299,12 @@ if ($("#world-canvas")) {
     }),
   );
   async function toggleSound() {
-    if (!sound) {
-      const { createSound } = await import("./sound.js");
-      sound = createSound();
-    }
+    if (!sound) sound = createSound();
     const enabled = sound.toggle();
-    $("#sound-toggle").textContent = "声音 " + (enabled ? "开" : "关");
-    $("#sound-toggle").setAttribute("aria-pressed", String(enabled));
+    musicWanted = enabled;
+    safeSave("kai-world-music", enabled);
+    updateSoundButton(enabled);
+    toast(enabled ? "♫ 背景音乐与动态引擎声已开启。" : "音乐已关闭。随时可以再打开。");
   }
   $("#sound-toggle").addEventListener("click", () =>
     toggleSound().catch(() => toast("声音暂时未能开启，仍可静音探索。")),
@@ -314,6 +336,7 @@ if ($("#world-canvas")) {
     if (!id || dialog.open) return;
     lastOpener = document.activeElement;
     world?.setPaused(true);
+    sound?.setDrive(0, 0);
     stamp(id);
     const z = zones.find((z) => z.id === id),
       p = projects.find((p) => p.id === id);
@@ -478,6 +501,6 @@ if ($("#world-canvas")) {
   else setTimeout(start, 200);
   document.addEventListener("visibilitychange", () => {
     if (document.hidden) sound?.suspend();
-    else sound?.resume();
+    else if (exploring) sound?.resume();
   });
 }

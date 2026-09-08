@@ -454,7 +454,10 @@ export async function buildScenery({ scene, collider, mobile, reduceMotion }) {
   }
   bench(7, 18, Math.PI / 2);
   bench(-8, 18, -Math.PI / 2);
-  collider(7,18,.8,2.8);collider(-8,18,.8,2.8);collider(-.7,12,10.5,1.4);collider(5,11,4.7,2.1);
+  collider(7,18,.8,2.8);collider(-8,18,.8,2.8);
+  // Match the separate K / AI letter groups instead of blocking the entire plaza.
+  // The gap remains driveable and gives a clear, forgiving route out of spawn.
+  collider(-4.5,12,3,1.4);collider(2.1,12,2.5,1.4);collider(5,11,4.7,2.1);
   function robot(x, z, mat = "blue", size = 1, parent = scene) {
     const g = group(x, 0, z, parent);
     g.scale.setScalar(size);

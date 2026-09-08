@@ -45,7 +45,9 @@ test('landing keeps independent 2D entry, world controls and fallback',()=>{
   assert.match(html,/<noscript>/);
   assert.match(html,/30 秒看懂我/);
   assert.match(html,/data-control="ArrowUp"/);
-  assert.match(html,/声音 关/);
+  assert.match(html,/音乐 关/);
+  assert.match(html,/SHIFT 加速/);
+  assert.match(html,/小车当前位置/);
 });
 test('built routes are static and the /resume alias is identical',()=>{
   const direct=readFileSync('dist/resume.html','utf8');
