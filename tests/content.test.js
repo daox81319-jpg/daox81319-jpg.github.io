@@ -5,6 +5,11 @@ import {resolve} from 'node:path';
 import {profile,projects,zones,experience,metrics,evaluationSteps} from '../src/content.js';
 import {landing,resume,projectPage,credits} from '../src/render.js';
 
+test('published build dependencies use the public npm registry',()=>{
+  const lock=JSON.parse(readFileSync('package-lock.json','utf8'));
+  for(const pkg of Object.values(lock.packages))if(pkg.resolved)assert.equal(new URL(pkg.resolved).hostname,'registry.npmjs.org');
+});
+
 test('one shared public content model covers the world, resume and project archive',()=>{
   assert.equal(zones.length,7);
   assert.equal(experience.length,2);
