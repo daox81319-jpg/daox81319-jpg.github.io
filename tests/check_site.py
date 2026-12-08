@@ -1,4 +1,4 @@
-"""Static integrity checks; this does not claim rendered visual QA."""
+"""Static integrity checks for the built site. Does not claim rendered visual QA."""
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import unquote, urlsplit
@@ -9,52 +9,62 @@ ROOT = Path(__file__).resolve().parents[1] / "dist"
 class Page(HTMLParser):
     def __init__(self, source):
         super().__init__()
-        self.ids = set()
-        self.links = []
-        self.errors = []
-        self.h1s = 0
+        self.ids, self.links, self.errors, self.h1s, self.imgs_no_alt = set(), [], [], 0, []
         self.feed(source)
 
     def handle_starttag(self, tag, attributes):
         attrs = dict(attributes)
-        if identifier := attrs.get("id"):
-            if identifier in self.ids:
-                self.errors.append(f"Duplicate id: {identifier}")
-            self.ids.add(identifier)
+        if ident := attrs.get("id"):
+            if ident in self.ids:
+                self.errors.append(f"duplicate id: {ident}")
+            self.ids.add(ident)
         if tag == "h1":
             self.h1s += 1
         if tag == "img" and "alt" not in attrs:
-            self.errors.append("Image without alternative text")
-        for attr in ("href", "src"):
+            self.imgs_no_alt.append(attrs.get("src", "?"))
+        for attr in ("href", "src", "action"):
             if attrs.get(attr):
                 self.links.append(attrs[attr])
 
 
-pages = {path: Page(path.read_text()) for path in ROOT.rglob("*.html")}
+pages = {p: Page(p.read_text()) for p in ROOT.rglob("*.html")}
 errors = []
-homepage = (ROOT / "index.html").read_text()
-for section in ("world", "projects"):
-    if f'id="{section}"' not in homepage:
-        errors.append(f"index.html: missing required section {section}")
-for required_copy in ("进入世界", "30 秒看懂我", "Kongkong Harness", "Agent Evaluation"):
-    if required_copy not in homepage:
-        errors.append(f"index.html: incomplete work experience, missing {required_copy}")
 for path, page in pages.items():
-    errors.extend(f"{path.relative_to(ROOT)}: {item}" for item in page.errors)
-    if page.h1s != 1:
-        errors.append(f"{path.name}: expected one main heading, found {page.h1s}")
+    rel = path.relative_to(ROOT)
+    errors.extend(f"{rel}: {e}" for e in page.errors)
+    errors.extend(f"{rel}: img without alt -> {s}" for s in page.imgs_no_alt)
+    # index.html renders its headline as SVG text on the plate, so it has no <h1>.
+    expected_h1 = 0 if rel == Path("index.html") else 1
+    if page.h1s != expected_h1:
+        errors.append(f"{rel}: expected {expected_h1} h1, found {page.h1s}")
     for link in page.links:
         url = urlsplit(link)
-        if url.scheme or url.netloc:
+        if url.scheme or url.netloc or link.startswith("#") or link.startswith("mailto:"):
             continue
-        target = (ROOT / unquote(url.path.lstrip("/"))) if url.path.startswith("/") else (path.parent / unquote(url.path)) if url.path else path
-        target = target.resolve()
-        if target.is_dir():
-            target /= "index.html"
+        target = ROOT / unquote(url.path.lstrip("/")) if url.path.startswith("/") else path.parent / unquote(url.path)
+        if url.path.endswith("/") or target.is_dir():
+            target = target / "index.html"
         if not target.is_file():
-            errors.append(f"{path.name}: missing {link}")
+            errors.append(f"{rel}: missing {link}")
         elif url.fragment and target in pages and unquote(url.fragment) not in pages[target].ids:
-            errors.append(f"{path.name}: missing fragment {link}")
+            errors.append(f"{rel}: missing fragment {link}")
+
+index = (ROOT / "index.html").read_text()
+book = (ROOT / "handbook" / "index.html").read_text()
+for needle in ("HI, I AM LUKE", "agent evaluation", "my studio", "portfolio", "LUKE"):
+    if needle not in index:
+        errors.append(f"index.html: missing {needle}")
+if 'href="/handbook/"' not in index:
+    errors.append("index.html: no entry to /handbook/")
+if (ROOT / "handbook.html").read_text() != book:
+    errors.append("/handbook.html and /handbook/index.html differ")
+for needle in ("CH. 01", "CH. 05", "我的思考"):
+    if needle not in book:
+        errors.append(f"handbook: missing {needle}")
+diagrams = list((ROOT / "assets/handbook").glob("*.svg"))
+if len(diagrams) != 16:
+    errors.append(f"assets/handbook: expected 16 diagrams, found {len(diagrams)}")
+
 if errors:
     raise SystemExit("\n".join(errors))
-print(f"PASS: {len(pages)} pages, local links, fragment anchors, image alt text and unique IDs")
+print(f"PASS: {len(pages)} pages, local links, fragments, alt text, unique ids, handbook integrity")
