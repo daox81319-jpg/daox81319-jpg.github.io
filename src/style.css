@@ -108,3 +108,5 @@ body.is-exploring{overflow:hidden}.is-exploring .world-preview{position:fixed;in
 .home-intro .landing-inline-actions .button{margin:0}
 @media(max-width:760px){.landing-inline-actions{gap:10px}.landing-inline-actions .button{flex:1;justify-content:space-between}}
 @media(max-width:760px){.landing-copy{padding-bottom:14px}.landing-actions a[href="/handbook/"]{display:none}}
+/* Boards carry dense labels: on phones let them scroll instead of shrinking to mush. */
+@media(max-width:760px){.hb-board{overflow-x:auto;-webkit-overflow-scrolling:touch}.hb-board img{min-width:600px}.hb-board:after{content:'← 图示可左右滑动 →';display:block;padding:6px 10px;font-size:10px;color:var(--muted);border-top:1px solid #1d28221f;background:#f3efe4}}
