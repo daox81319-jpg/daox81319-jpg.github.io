@@ -10,7 +10,7 @@ a{color:inherit}
 .logo{font-family:Anton,sans-serif;font-size:24px;letter-spacing:.02em;text-decoration:none;color:#fff}
 .pill{display:inline-flex;align-items:center;height:34px;padding:0 16px;border-radius:99px;background:var(--mint);color:var(--g900);font-size:13px;font-weight:700;text-decoration:none;transition:transform .2s}
 .pill:hover{transform:translateY(-1px)}
-.wrap{max-width:1180px;margin:0 auto;padding:0 clamp(18px,4vw,54px) 90px}
+.wrap{max-width:1180px;margin:0 auto;overflow-x:clip;padding:0 clamp(18px,4vw,54px) 90px}
 
 /* hero */
 .hero{padding:clamp(40px,7vw,86px) 0 clamp(28px,4vw,44px);border-bottom:1px solid rgba(207,238,224,.18)}
@@ -26,7 +26,7 @@ a{color:inherit}
 .btn.solid{background:var(--mint);color:var(--g900);border-color:var(--mint)}
 
 /* layout */
-.cols{display:grid;grid-template-columns:190px minmax(0,1fr);gap:clamp(28px,4vw,64px);align-items:start;padding-top:clamp(28px,4vw,44px)}
+.cols{display:grid;grid-template-columns:190px minmax(0,1fr);min-width:0;gap:clamp(28px,4vw,64px);align-items:start;padding-top:clamp(28px,4vw,44px)}
 .toc{position:sticky;top:82px;display:grid;gap:2px}
 .toc b{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:#8fc4ac;margin-bottom:10px}
 .toc a{display:flex;gap:10px;align-items:baseline;padding:9px 0;font-size:14px;font-weight:650;text-decoration:none;border-bottom:1px solid rgba(207,238,224,.14);transition:color .18s,transform .18s}
@@ -35,7 +35,7 @@ a{color:inherit}
 .toc i{margin-top:14px;font-size:11px;font-style:normal;line-height:1.7;color:#87a999}
 
 /* document: paper card on the dark stage */
-.doc{background:var(--paper);color:var(--ink);border-radius:6px;padding:clamp(26px,4vw,54px);box-shadow:0 30px 70px rgba(0,0,0,.34)}
+.doc{min-width:0;max-width:100%;background:var(--paper);color:var(--ink);border-radius:6px;padding:clamp(26px,4vw,54px);box-shadow:0 30px 70px rgba(0,0,0,.34)}
 .doc section{padding-top:34px;margin-top:34px;border-top:1px solid rgba(13,15,14,.14)}
 .doc section:first-child{border-top:0;margin-top:0;padding-top:0}
 .doc h2{margin:0 0 18px;font-size:clamp(24px,3vw,34px);line-height:1.28;letter-spacing:-.02em;font-weight:800}
@@ -88,9 +88,24 @@ a{color:inherit}
  .doc{padding:20px}
  .grid{grid-template-columns:1fr;gap:16px}
  .doc table{min-width:440px;font-size:12px}
- .fig{overflow-x:auto}
+ .doc,.doc section,.tw{min-width:0;max-width:100%}
+ .fig{overflow-x:auto;max-width:100%}
  .fig img{min-width:560px}
  .fig:after{content:'← 图示可左右滑动 →';display:block;padding:6px 10px;font-size:10px;color:#5a6580;border-top:1px solid rgba(13,15,14,.12)}
  .toc{grid-template-columns:1fr}
+}
+@media(max-width:620px){
+ /* Tables become stacked records so no column is cut off on a phone. */
+ .tw{border:0;border-radius:0;overflow:visible}
+ .doc table{min-width:0;width:100%;display:block}
+ .doc thead{display:none}
+ .doc tbody{display:grid;gap:12px}
+ .doc tr{display:block;border:1px solid rgba(13,15,14,.18);border-radius:6px;background:#fdfbf6;overflow:hidden}
+ .doc tbody tr:nth-child(even) td{background:transparent}
+ .doc tbody tr td:first-child,.doc tbody tr:nth-child(even) td:first-child{background:var(--g800);color:var(--mint)}
+ .doc td{display:block;padding:10px 13px;border-top:1px solid rgba(13,15,14,.1)}
+ .doc td:first-child{border-top:0;background:var(--g800);color:var(--mint);font-weight:800;white-space:normal}
+ .doc td:before{content:attr(data-h);display:block;font-size:10.5px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--g700);margin-bottom:3px}
+ .doc td:first-child:before,.doc td[data-h=""]:before{display:none}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}

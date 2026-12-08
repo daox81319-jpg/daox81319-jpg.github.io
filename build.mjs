@@ -8,12 +8,20 @@ const slug = (s) => String(s).replace(/\./g, "-");
 const board = (id) =>
   `<figure class="fig"><img src="/assets/handbook/${id}.svg" alt="手册图示：${esc(id)}" loading="lazy" decoding="async"></figure>`;
 
-const table = (b) =>
-  `<div class="tw"><table>${
-    b.head ? `<thead><tr>${b.head.map((c) => `<th>${c || "对比项"}</th>`).join("")}</tr></thead>` : ""
+const table = (b) => {
+  const head = b.head && b.head.length ? b.head : null;
+  const label = (i) => (head && head[i] ? head[i] : "");
+  return `<div class="tw"><table>${
+    head ? `<thead><tr>${head.map((c) => `<th>${c || "对比项"}</th>`).join("")}</tr></thead>` : ""
   }<tbody>${b.rows
-    .map((r) => `<tr>${r.map((c, i) => `<td${i === 0 ? ' class="k"' : ""}>${c}</td>`).join("")}</tr>`)
+    .map(
+      (r) =>
+        `<tr>${r
+          .map((c, i) => `<td${i === 0 ? ' class="k"' : ""} data-h="${esc(label(i))}">${c}</td>`)
+          .join("")}</tr>`,
+    )
     .join("")}</tbody></table></div>`;
+};
 
 const run = (bs) =>
   bs
