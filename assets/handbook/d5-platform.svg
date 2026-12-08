@@ -1,0 +1,119 @@
+<svg role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 788"  font-family="Noto Sans SC, PingFang SC, Helvetica, sans-serif">
+<rect x="0" y="0" width="960" height="788" rx="8" fill="#F5F5F5" stroke="none" stroke-width="0"/>
+<text x="40" y="46" font-size="10" fill="#BF4520" text-anchor="start" font-weight="600" letter-spacing="0.18em">PLATFORM</text>
+<text x="40" y="78" font-size="22" fill="#2D3142" text-anchor="start" font-weight="600">自动化评测平台全景</text>
+<text x="40" y="102" font-size="13" fill="#5A6580" text-anchor="start" font-weight="400">五件事，加一个把它们串起来的管理平台</text>
+<line x1="40" y1="122" x2="920" y2="122" stroke="#DDDEE0" stroke-width="1"/>
+<text x="40" y="160" font-size="12" fill="#5A6580" text-anchor="start" font-weight="500">评测对象</text>
+<rect x="40" y="172" width="360" height="56" rx="6" fill="#F5F5F5" stroke="none" stroke-width="0"/>
+<rect x="40" y="172" width="360" height="56" rx="6" fill="#EFEFF0" stroke="#B9BABF" stroke-width="1"/>
+<text x="56" y="195.0" font-size="14" fill="#2D3142" text-anchor="start" font-weight="600">IW Product</text>
+<text x="56" y="215.0" font-size="12" fill="#5A6580" text-anchor="start" font-weight="400">Amoo · PA · Step Studio · Step Live</text>
+<rect x="416" y="172" width="240" height="56" rx="6" fill="#F5F5F5" stroke="none" stroke-width="0"/>
+<rect x="416" y="172" width="240" height="56" rx="6" fill="#EFEFF0" stroke="#B9BABF" stroke-width="1"/>
+<text x="432" y="195.0" font-size="14" fill="#2D3142" text-anchor="start" font-weight="600">IW Model</text>
+<text x="432" y="215.0" font-size="12" fill="#5A6580" text-anchor="start" font-weight="400">Live · Pro · Flash · Edge</text>
+<rect x="672" y="172" width="248" height="56" rx="6" fill="#F5F5F5" stroke="none" stroke-width="0"/>
+<rect x="672" y="172" width="248" height="56" rx="6" fill="#EFEFF0" stroke="#B9BABF" stroke-width="1"/>
+<text x="688" y="195.0" font-size="14" fill="#2D3142" text-anchor="start" font-weight="600">横向评测</text>
+<text x="688" y="215.0" font-size="12" fill="#5A6580" text-anchor="start" font-weight="400">竞品 Model 与 Product</text>
+<path d="M 480 228 L 480 246" fill="none" stroke="#4F5D75" stroke-width="1.2"/>
+<polygon points="480.0,252.0 476.1,245.0 483.9,245.0" fill="#4F5D75"/>
+<rect x="40" y="252" width="880" height="72" rx="6" fill="#FFFFFF" stroke="#2D3142" stroke-width="1"/>
+<rect x="56" y="264" width="33" height="16" rx="2" fill="none" stroke="#4F5D75" stroke-width="0.8"/>
+<text x="72.0" y="275.5" font-size="9" fill="#4F5D75" text-anchor="middle" font-weight="500" letter-spacing="0.12em">SOP</text>
+<text x="56" y="308" font-size="14" fill="#2D3142" text-anchor="start" font-weight="600">自动化评测 SOP</text>
+<rect x="272" y="264" width="196" height="48" rx="6" fill="#F5F5F5" stroke="none" stroke-width="0"/>
+<rect x="272" y="264" width="196" height="48" rx="6" fill="#EBEBEC" stroke="#4F5D75" stroke-width="1"/>
+<text x="370.0" y="283.0" font-size="13" fill="#2D3142" text-anchor="middle" font-weight="600">Human</text>
+<text x="370.0" y="302.0" font-size="11" fill="#5A6580" text-anchor="middle" font-weight="400">全人工</text>
+<rect x="484" y="264" width="196" height="48" rx="6" fill="#F5F5F5" stroke="none" stroke-width="0"/>
+<rect x="484" y="264" width="196" height="48" rx="6" fill="#F5F5F5" stroke="#CDCED3" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="582.0" y="283.0" font-size="13" fill="#2D3142" text-anchor="middle" font-weight="600">Copilot</text>
+<text x="582.0" y="302.0" font-size="11" fill="#5A6580" text-anchor="middle" font-weight="400">一致性 &lt; 95%</text>
+<rect x="696" y="264" width="196" height="48" rx="6" fill="#F5F5F5" stroke="none" stroke-width="0"/>
+<rect x="696" y="264" width="196" height="48" rx="6" fill="#F6E9E4" stroke="#BF4520" stroke-width="1.2"/>
+<text x="794.0" y="283.0" font-size="13" fill="#2D3142" text-anchor="middle" font-weight="600">Agent</text>
+<text x="794.0" y="302.0" font-size="11" fill="#5A6580" text-anchor="middle" font-weight="400">一致性 ≥ 95%</text>
+<path d="M 480 324 L 480 342" fill="none" stroke="#4F5D75" stroke-width="1.2"/>
+<polygon points="480.0,348.0 476.1,341.0 483.9,341.0" fill="#4F5D75"/>
+<rect x="40" y="348" width="280" height="240" rx="6" fill="#FFFFFF" stroke="#2D3142" stroke-width="1"/>
+<rect x="56" y="362" width="33" height="16" rx="2" fill="none" stroke="#4F5D75" stroke-width="0.8"/>
+<text x="72.0" y="373.5" font-size="9" fill="#4F5D75" text-anchor="middle" font-weight="500" letter-spacing="0.12em">RUN</text>
+<text x="56" y="404" font-size="15" fill="#2D3142" text-anchor="start" font-weight="600">自动化运行</text>
+<rect x="56" y="420" width="248" height="44" rx="4" fill="#FFFFFF" stroke="#BFC0C0" stroke-width="1"/>
+<text x="68" y="439" font-size="13" fill="#2D3142" text-anchor="start" font-weight="600">环境接入</text>
+<text x="68" y="456" font-size="11" fill="#5A6580" text-anchor="start" font-weight="400">真机 App · Web · API</text>
+<rect x="56" y="472" width="248" height="44" rx="4" fill="#FFFFFF" stroke="#BFC0C0" stroke-width="1"/>
+<text x="68" y="491" font-size="13" fill="#2D3142" text-anchor="start" font-weight="600">资源调度</text>
+<text x="68" y="508" font-size="11" fill="#5A6580" text-anchor="start" font-weight="400">账号 · 登录态 · 设备</text>
+<rect x="56" y="524" width="248" height="44" rx="4" fill="#FFFFFF" stroke="#BFC0C0" stroke-width="1"/>
+<text x="68" y="543" font-size="13" fill="#2D3142" text-anchor="start" font-weight="600">信息采集</text>
+<text x="68" y="560" font-size="11" fill="#5A6580" text-anchor="start" font-weight="400">产物 · 录屏 · Trace</text>
+<path d="M 320 468.0 L 334 468.0" fill="none" stroke="#4F5D75" stroke-width="1.2"/>
+<polygon points="340.0,468.0 333.0,464.1 333.0,471.9" fill="#4F5D75"/>
+<rect x="340" y="348" width="280" height="240" rx="6" fill="#F6E9E4" stroke="#BF4520" stroke-width="1.2"/>
+<rect x="356" y="362" width="46" height="16" rx="2" fill="none" stroke="#BF4520" stroke-width="0.8"/>
+<text x="378.5" y="373.5" font-size="9" fill="#BF4520" text-anchor="middle" font-weight="500" letter-spacing="0.12em">JUDGE</text>
+<text x="356" y="404" font-size="15" fill="#2D3142" text-anchor="start" font-weight="600">自动化评分</text>
+<rect x="356" y="420" width="248" height="44" rx="4" fill="#FFFFFF" stroke="#BFC0C0" stroke-width="1"/>
+<text x="368" y="439" font-size="13" fill="#2D3142" text-anchor="start" font-weight="600">规则检查</text>
+<text x="368" y="456" font-size="11" fill="#5A6580" text-anchor="start" font-weight="400">结果 · 参数 · 状态</text>
+<rect x="356" y="472" width="248" height="44" rx="4" fill="#FFFFFF" stroke="#BFC0C0" stroke-width="1"/>
+<text x="368" y="491" font-size="13" fill="#2D3142" text-anchor="start" font-weight="600">LLM Judge</text>
+<text x="368" y="508" font-size="11" fill="#5A6580" text-anchor="start" font-weight="400">答案和 Rubric 逐项</text>
+<rect x="356" y="524" width="248" height="44" rx="4" fill="#FFFFFF" stroke="#BFC0C0" stroke-width="1"/>
+<text x="368" y="543" font-size="13" fill="#2D3142" text-anchor="start" font-weight="600">产物验收</text>
+<text x="368" y="560" font-size="11" fill="#5A6580" text-anchor="start" font-weight="400">Agent 实际操作核验</text>
+<path d="M 620 468.0 L 634 468.0" fill="none" stroke="#4F5D75" stroke-width="1.2"/>
+<polygon points="640.0,468.0 633.0,464.1 633.0,471.9" fill="#4F5D75"/>
+<rect x="640" y="348" width="280" height="240" rx="6" fill="#FFFFFF" stroke="#2D3142" stroke-width="1"/>
+<rect x="656" y="362" width="53" height="16" rx="2" fill="none" stroke="#4F5D75" stroke-width="0.8"/>
+<text x="682.0" y="373.5" font-size="9" fill="#4F5D75" text-anchor="middle" font-weight="500" letter-spacing="0.12em">REPORT</text>
+<text x="656" y="404" font-size="15" fill="#2D3142" text-anchor="start" font-weight="600">自动化报告</text>
+<rect x="656" y="420" width="248" height="44" rx="4" fill="#FFFFFF" stroke="#BFC0C0" stroke-width="1"/>
+<text x="668" y="439" font-size="13" fill="#2D3142" text-anchor="start" font-weight="600">报告草稿</text>
+<text x="668" y="456" font-size="11" fill="#5A6580" text-anchor="start" font-weight="400">得分 · 趋势 · Case</text>
+<rect x="656" y="472" width="248" height="44" rx="4" fill="#FFFFFF" stroke="#BFC0C0" stroke-width="1"/>
+<text x="668" y="491" font-size="13" fill="#2D3142" text-anchor="start" font-weight="600">技术补充</text>
+<text x="668" y="508" font-size="11" fill="#5A6580" text-anchor="start" font-weight="400">归因 · 动作 · 时间</text>
+<rect x="656" y="524" width="248" height="44" rx="4" fill="#FFFFFF" stroke="#BFC0C0" stroke-width="1"/>
+<text x="668" y="543" font-size="13" fill="#2D3142" text-anchor="start" font-weight="600">人工确认</text>
+<text x="668" y="560" font-size="11" fill="#5A6580" text-anchor="start" font-weight="400">Bench PM 发布</text>
+<path d="M 480 612 L 480 596" fill="none" stroke="#4F5D75" stroke-width="1.2" stroke-dasharray="5 4"/>
+<polygon points="480.0,590.0 476.1,597.0 483.9,597.0" fill="#4F5D75"/>
+<rect x="40" y="612" width="880" height="64" rx="6" fill="#FFFFFF" stroke="#BFC0C0" stroke-width="1"/>
+<rect x="56" y="624" width="72" height="16" rx="2" fill="none" stroke="#4F5D75" stroke-width="0.8"/>
+<text x="91.5" y="635.5" font-size="9" fill="#4F5D75" text-anchor="middle" font-weight="500" letter-spacing="0.12em">CALIBRATE</text>
+<text x="56" y="664" font-size="14" fill="#2D3142" text-anchor="start" font-weight="600">人机一致性提升</text>
+<rect x="300" y="628" width="128" height="32" rx="4" fill="#F5F5F5" stroke="#BFC0C0" stroke-width="1"/>
+<text x="364" y="649" font-size="12" fill="#2D3142" text-anchor="middle" font-weight="500">人工标注</text>
+<path d="M 428 644 L 450 644" fill="none" stroke="#4F5D75" stroke-width="1.2"/>
+<polygon points="456.0,644.0 449.0,640.1 449.0,647.9" fill="#4F5D75"/>
+<rect x="456" y="628" width="128" height="32" rx="4" fill="#F5F5F5" stroke="#BFC0C0" stroke-width="1"/>
+<text x="520" y="649" font-size="12" fill="#2D3142" text-anchor="middle" font-weight="500">对照比较</text>
+<path d="M 584 644 L 606 644" fill="none" stroke="#4F5D75" stroke-width="1.2"/>
+<polygon points="612.0,644.0 605.0,640.1 605.0,647.9" fill="#4F5D75"/>
+<rect x="612" y="628" width="128" height="32" rx="4" fill="#F5F5F5" stroke="#BFC0C0" stroke-width="1"/>
+<text x="676" y="649" font-size="12" fill="#2D3142" text-anchor="middle" font-weight="500">优化迭代</text>
+<path d="M 740 644 L 762 644" fill="none" stroke="#4F5D75" stroke-width="1.2"/>
+<polygon points="768.0,644.0 761.0,640.1 761.0,647.9" fill="#4F5D75"/>
+<rect x="768" y="628" width="128" height="32" rx="4" fill="#F5F5F5" stroke="#BFC0C0" stroke-width="1"/>
+<text x="832" y="649" font-size="12" fill="#2D3142" text-anchor="middle" font-weight="500">持续监测</text>
+<rect x="40" y="692" width="880" height="64" rx="6" fill="#EBEBEC" stroke="#4F5D75" stroke-width="1"/>
+<rect x="56" y="704" width="40" height="16" rx="2" fill="none" stroke="#4F5D75" stroke-width="0.8"/>
+<text x="75.5" y="715.5" font-size="9" fill="#4F5D75" text-anchor="middle" font-weight="500" letter-spacing="0.12em">BASE</text>
+<text x="56" y="744" font-size="14" fill="#2D3142" text-anchor="start" font-weight="600">评测管理平台</text>
+<rect x="232" y="708" width="100" height="32" rx="4" fill="#FFFFFF" stroke="#BFC0C0" stroke-width="1"/>
+<text x="282" y="729" font-size="12" fill="#2D3142" text-anchor="middle" font-weight="500">评测集</text>
+<rect x="346" y="708" width="100" height="32" rx="4" fill="#FFFFFF" stroke="#BFC0C0" stroke-width="1"/>
+<text x="396" y="729" font-size="12" fill="#2D3142" text-anchor="middle" font-weight="500">任务配置</text>
+<rect x="460" y="708" width="100" height="32" rx="4" fill="#FFFFFF" stroke="#BFC0C0" stroke-width="1"/>
+<text x="510" y="729" font-size="12" fill="#2D3142" text-anchor="middle" font-weight="500">评分器</text>
+<rect x="574" y="708" width="100" height="32" rx="4" fill="#FFFFFF" stroke="#BFC0C0" stroke-width="1"/>
+<text x="624" y="729" font-size="12" fill="#2D3142" text-anchor="middle" font-weight="500">批量运行</text>
+<rect x="688" y="708" width="100" height="32" rx="4" fill="#FFFFFF" stroke="#BFC0C0" stroke-width="1"/>
+<text x="738" y="729" font-size="12" fill="#2D3142" text-anchor="middle" font-weight="500">自动评分</text>
+<rect x="802" y="708" width="100" height="32" rx="4" fill="#FFFFFF" stroke="#BFC0C0" stroke-width="1"/>
+<text x="852" y="729" font-size="12" fill="#2D3142" text-anchor="middle" font-weight="500">人工审核</text>
+</svg>

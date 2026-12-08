@@ -1,0 +1,64 @@
+<svg role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 596"  font-family="Noto Sans SC, PingFang SC, Helvetica, sans-serif">
+<rect x="0" y="0" width="960" height="596" rx="8" fill="#F5F5F5" stroke="none" stroke-width="0"/>
+<text x="40" y="46" font-size="10" fill="#BF4520" text-anchor="start" font-weight="600" letter-spacing="0.18em">PERSONAL AGENT</text>
+<text x="40" y="78" font-size="22" fill="#2D3142" text-anchor="start" font-weight="600">三层结构，一条演进</text>
+<text x="40" y="102" font-size="13" fill="#5A6580" text-anchor="start" font-weight="400">App 解决需求，注重过程；Agent 交付结果，注重连接</text>
+<line x1="40" y1="122" x2="920" y2="122" stroke="#DDDEE0" stroke-width="1"/>
+<text x="40" y="160" font-size="10" fill="#4F5D75" text-anchor="start" font-weight="600" letter-spacing="0.18em">LAYERS</text>
+<rect x="40" y="176" width="560" height="108" rx="6" fill="#F5F5F5" stroke="none" stroke-width="0"/>
+<rect x="40" y="176" width="560" height="108" rx="6" fill="#FFFFFF" stroke="#2D3142" stroke-width="1"/>
+<rect x="56" y="190" width="66" height="16" rx="2" fill="none" stroke="#4F5D75" stroke-width="0.8"/>
+<text x="88.5" y="201.5" font-size="9" fill="#4F5D75" text-anchor="middle" font-weight="500" letter-spacing="0.12em">LAYER 03</text>
+<text x="56" y="232" font-size="16" fill="#2D3142" text-anchor="start" font-weight="600">硬件层</text>
+<text x="56" y="256" font-size="12" fill="#5A6580" text-anchor="start" font-weight="400">和用户直接交互</text>
+<rect x="550" y="217.0" width="34" height="26" rx="4" fill="#FFFFFF" stroke="#BFC0C0" stroke-width="1"/>
+<text x="567.0" y="234.0" font-size="12" fill="#2D3142" text-anchor="middle" font-weight="500">VR</text>
+<rect x="476" y="217.0" width="66" height="26" rx="4" fill="#FFFFFF" stroke="#BFC0C0" stroke-width="1"/>
+<text x="509.0" y="234.0" font-size="12" fill="#2D3142" text-anchor="middle" font-weight="500">AI 手表</text>
+<rect x="402" y="217.0" width="66" height="26" rx="4" fill="#FFFFFF" stroke="#BFC0C0" stroke-width="1"/>
+<text x="435.0" y="234.0" font-size="12" fill="#2D3142" text-anchor="middle" font-weight="500">AI 眼镜</text>
+<rect x="40" y="300" width="560" height="108" rx="6" fill="#F5F5F5" stroke="none" stroke-width="0"/>
+<rect x="40" y="300" width="560" height="108" rx="6" fill="#F6E9E4" stroke="#BF4520" stroke-width="1.2"/>
+<rect x="56" y="314" width="66" height="16" rx="2" fill="none" stroke="#BF4520" stroke-width="0.8"/>
+<text x="88.5" y="325.5" font-size="9" fill="#BF4520" text-anchor="middle" font-weight="500" letter-spacing="0.12em">LAYER 02</text>
+<text x="56" y="356" font-size="16" fill="#2D3142" text-anchor="start" font-weight="600">Agent 层</text>
+<text x="56" y="380" font-size="12" fill="#5A6580" text-anchor="start" font-weight="400">执行任务，交付结果</text>
+<rect x="499" y="341.0" width="85" height="26" rx="4" fill="#FFFFFF" stroke="#BFC0C0" stroke-width="1"/>
+<text x="541.5" y="358.0" font-size="12" fill="#2D3142" text-anchor="middle" font-weight="500">Proactive</text>
+<rect x="392" y="341.0" width="99" height="26" rx="4" fill="#FFFFFF" stroke="#BFC0C0" stroke-width="1"/>
+<text x="441.5" y="358.0" font-size="12" fill="#2D3142" text-anchor="middle" font-weight="500">Persistence</text>
+<rect x="321" y="341.0" width="63" height="26" rx="4" fill="#FFFFFF" stroke="#BFC0C0" stroke-width="1"/>
+<text x="352.5" y="358.0" font-size="12" fill="#2D3142" text-anchor="middle" font-weight="500">Memory</text>
+<rect x="40" y="424" width="560" height="108" rx="6" fill="#F5F5F5" stroke="none" stroke-width="0"/>
+<rect x="40" y="424" width="560" height="108" rx="6" fill="#EBEBEC" stroke="#4F5D75" stroke-width="1"/>
+<rect x="56" y="438" width="66" height="16" rx="2" fill="none" stroke="#4F5D75" stroke-width="0.8"/>
+<text x="88.5" y="449.5" font-size="9" fill="#4F5D75" text-anchor="middle" font-weight="500" letter-spacing="0.12em">LAYER 01</text>
+<text x="56" y="480" font-size="16" fill="#2D3142" text-anchor="start" font-weight="600">软件层</text>
+<text x="56" y="504" font-size="12" fill="#5A6580" text-anchor="start" font-weight="400">集成所有 App，办公和生活都接进来</text>
+<rect x="540" y="465.0" width="44" height="26" rx="4" fill="#FFFFFF" stroke="#BFC0C0" stroke-width="1"/>
+<text x="562.0" y="482.0" font-size="12" fill="#2D3142" text-anchor="middle" font-weight="500">家居</text>
+<rect x="488" y="465.0" width="44" height="26" rx="4" fill="#FFFFFF" stroke="#BFC0C0" stroke-width="1"/>
+<text x="510.0" y="482.0" font-size="12" fill="#2D3142" text-anchor="middle" font-weight="500">购物</text>
+<rect x="436" y="465.0" width="44" height="26" rx="4" fill="#FFFFFF" stroke="#BFC0C0" stroke-width="1"/>
+<text x="458.0" y="482.0" font-size="12" fill="#2D3142" text-anchor="middle" font-weight="500">出行</text>
+<rect x="384" y="465.0" width="44" height="26" rx="4" fill="#FFFFFF" stroke="#BFC0C0" stroke-width="1"/>
+<text x="406.0" y="482.0" font-size="12" fill="#2D3142" text-anchor="middle" font-weight="500">办公</text>
+<text x="640" y="160" font-size="10" fill="#4F5D75" text-anchor="start" font-weight="600" letter-spacing="0.18em">INTERFACE</text>
+<rect x="640" y="176.0" width="280" height="72" rx="6" fill="#F5F5F5" stroke="none" stroke-width="0"/>
+<rect x="640" y="176.0" width="280" height="72" rx="6" fill="#EFEFF0" stroke="#B9BABF" stroke-width="1"/>
+<text x="656" y="207.5" font-size="15" fill="#2D3142" text-anchor="start" font-weight="600">对话框</text>
+<text x="656" y="227.5" font-size="12" fill="#5A6580" text-anchor="start" font-weight="400">人一句一句地说</text>
+<path d="M 780 248.0 L 780 312.0" fill="none" stroke="#4F5D75" stroke-width="1.2"/>
+<polygon points="780.0,318.0 776.1,311.0 783.9,311.0" fill="#4F5D75"/>
+<rect x="640" y="318.0" width="280" height="72" rx="6" fill="#F5F5F5" stroke="none" stroke-width="0"/>
+<rect x="640" y="318.0" width="280" height="72" rx="6" fill="#FFFFFF" stroke="#2D3142" stroke-width="1"/>
+<text x="656" y="349.5" font-size="15" fill="#2D3142" text-anchor="start" font-weight="600">工具</text>
+<text x="656" y="369.5" font-size="12" fill="#5A6580" text-anchor="start" font-weight="400">Agent 替人点界面</text>
+<path d="M 780 390.0 L 780 454.0" fill="none" stroke="#4F5D75" stroke-width="1.2"/>
+<polygon points="780.0,460.0 776.1,453.0 783.9,453.0" fill="#4F5D75"/>
+<rect x="640" y="460.0" width="280" height="72" rx="6" fill="#F5F5F5" stroke="none" stroke-width="0"/>
+<rect x="640" y="460.0" width="280" height="72" rx="6" fill="#F6E9E4" stroke="#BF4520" stroke-width="1.2"/>
+<text x="656" y="491.5" font-size="15" fill="#2D3142" text-anchor="start" font-weight="600">CLI</text>
+<text x="656" y="511.5" font-size="12" fill="#5A6580" text-anchor="start" font-weight="400">Agent 直接调用能力</text>
+<text x="40" y="572" font-size="13" fill="#5A6580" text-anchor="start" font-weight="400">界面越来越薄，结果越来越近。</text>
+</svg>

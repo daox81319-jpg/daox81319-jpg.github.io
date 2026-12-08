@@ -1,0 +1,50 @@
+<svg role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 480"  font-family="Noto Sans SC, PingFang SC, Helvetica, sans-serif">
+<rect x="0" y="0" width="960" height="480" rx="8" fill="#F5F5F5" stroke="none" stroke-width="0"/>
+<text x="40" y="46" font-size="10" fill="#BF4520" text-anchor="start" font-weight="600" letter-spacing="0.18em">MEMORY</text>
+<text x="40" y="78" font-size="22" fill="#2D3142" text-anchor="start" font-weight="600">一句话进来，记忆要分清四类</text>
+<text x="40" y="102" font-size="13" fill="#5A6580" text-anchor="start" font-weight="400">记住不难，难的是记对和忘对</text>
+<line x1="40" y1="122" x2="920" y2="122" stroke="#DDDEE0" stroke-width="1"/>
+<rect x="40" y="254.0" width="176" height="88" rx="6" fill="#F5F5F5" stroke="none" stroke-width="0"/>
+<rect x="40" y="254.0" width="176" height="88" rx="6" fill="#E4E6E8" stroke="#5A6580" stroke-width="1"/>
+<rect x="52" y="266.0" width="46" height="16" rx="2" fill="none" stroke="#4F5D75" stroke-width="0.8"/>
+<text x="74.5" y="277.5" font-size="9" fill="#4F5D75" text-anchor="middle" font-weight="500" letter-spacing="0.12em">INPUT</text>
+<text x="128.0" y="317.5" font-size="15" fill="#2D3142" text-anchor="middle" font-weight="600">用户说的一句话</text>
+<line x1="216" y1="298.0" x2="256" y2="298.0" stroke="#4F5D75" stroke-width="1.2"/>
+<line x1="256" y1="184.0" x2="256" y2="412.0" stroke="#4F5D75" stroke-width="1.2"/>
+<path d="M 256 184.0 L 290 184.0" fill="none" stroke="#4F5D75" stroke-width="1.2"/>
+<polygon points="296.0,184.0 289.0,180.2 289.0,187.8" fill="#4F5D75"/>
+<rect x="296" y="156" width="180" height="56" rx="6" fill="#F5F5F5" stroke="none" stroke-width="0"/>
+<rect x="296" y="156" width="180" height="56" rx="6" fill="#FFFFFF" stroke="#2D3142" stroke-width="1"/>
+<text x="312" y="189.5" font-size="15" fill="#2D3142" text-anchor="start" font-weight="600">客观事实</text>
+<rect x="424" y="176" width="40" height="16" rx="2" fill="none" stroke="#4F5D75" stroke-width="0.8"/>
+<text x="443.5" y="187.5" font-size="9" fill="#4F5D75" text-anchor="middle" font-weight="500" letter-spacing="0.12em">FACT</text>
+<line x1="476" y1="184.0" x2="500" y2="184.0" stroke="#BFC0C0" stroke-width="1"/>
+<text x="512" y="189.0" font-size="13" fill="#2D3142" text-anchor="start" font-weight="400">长期保存，直接用；和新信息冲突时，以事实为准</text>
+<path d="M 256 260.0 L 290 260.0" fill="none" stroke="#4F5D75" stroke-width="1.2"/>
+<polygon points="296.0,260.0 289.0,256.1 289.0,263.9" fill="#4F5D75"/>
+<rect x="296" y="232" width="180" height="56" rx="6" fill="#F5F5F5" stroke="none" stroke-width="0"/>
+<rect x="296" y="232" width="180" height="56" rx="6" fill="#FFFFFF" stroke="#2D3142" stroke-width="1"/>
+<text x="312" y="265.5" font-size="15" fill="#2D3142" text-anchor="start" font-weight="600">稳定偏好</text>
+<rect x="385" y="252" width="79" height="16" rx="2" fill="none" stroke="#4F5D75" stroke-width="0.8"/>
+<text x="424.0" y="263.5" font-size="9" fill="#4F5D75" text-anchor="middle" font-weight="500" letter-spacing="0.12em">PREFERENCE</text>
+<line x1="476" y1="260.0" x2="500" y2="260.0" stroke="#BFC0C0" stroke-width="1"/>
+<text x="512" y="265.0" font-size="13" fill="#2D3142" text-anchor="start" font-weight="400">长期保存，但会变，要跟着新的行为更新</text>
+<path d="M 256 336.0 L 290 336.0" fill="none" stroke="#4F5D75" stroke-width="1.2"/>
+<polygon points="296.0,336.0 289.0,332.1 289.0,339.9" fill="#4F5D75"/>
+<rect x="296" y="308" width="180" height="56" rx="6" fill="#F5F5F5" stroke="none" stroke-width="0"/>
+<rect x="296" y="308" width="180" height="56" rx="6" fill="#EBEBEC" stroke="#4F5D75" stroke-width="1"/>
+<text x="312" y="341.5" font-size="15" fill="#2D3142" text-anchor="start" font-weight="600">当时的想法</text>
+<rect x="411" y="328" width="53" height="16" rx="2" fill="none" stroke="#4F5D75" stroke-width="0.8"/>
+<text x="437.0" y="339.5" font-size="9" fill="#4F5D75" text-anchor="middle" font-weight="500" letter-spacing="0.12em">MOMENT</text>
+<line x1="476" y1="336.0" x2="500" y2="336.0" stroke="#BFC0C0" stroke-width="1"/>
+<text x="512" y="341.0" font-size="13" fill="#2D3142" text-anchor="start" font-weight="400">有时效，过了那个场景就放下</text>
+<path d="M 256 412.0 L 290 412.0" fill="none" stroke="#4F5D75" stroke-width="1.2"/>
+<polygon points="296.0,412.0 289.0,408.1 289.0,415.9" fill="#4F5D75"/>
+<rect x="296" y="384" width="180" height="56" rx="6" fill="#F5F5F5" stroke="none" stroke-width="0"/>
+<rect x="296" y="384" width="180" height="56" rx="6" fill="#F5F5F5" stroke="#CDCED3" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="312" y="417.5" font-size="15" fill="#2D3142" text-anchor="start" font-weight="600">说说而已</text>
+<rect x="405" y="404" width="59" height="16" rx="2" fill="none" stroke="#4F5D75" stroke-width="0.8"/>
+<text x="434.0" y="415.5" font-size="9" fill="#4F5D75" text-anchor="middle" font-weight="500" letter-spacing="0.12em">CHATTER</text>
+<line x1="476" y1="412.0" x2="500" y2="412.0" stroke="#BFC0C0" stroke-width="1"/>
+<text x="512" y="417.0" font-size="13" fill="#2D3142" text-anchor="start" font-weight="400">记下来，但不当成任务去执行</text>
+</svg>

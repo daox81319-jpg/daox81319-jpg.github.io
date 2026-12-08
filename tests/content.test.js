@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import {readFileSync,existsSync} from 'node:fs';
 import {resolve} from 'node:path';
 import {profile,projects,zones,experience,metrics,evaluationSteps} from '../src/content.js';
-import {landing,resume,projectPage,credits} from '../src/render.js';
+import {landing,resume,projectPage,credits,handbook} from '../src/render.js';
 
 test('published build dependencies use the public npm registry',()=>{
   const lock=JSON.parse(readFileSync('package-lock.json','utf8'));
@@ -49,9 +49,27 @@ test('landing keeps independent 2D entry, world controls and fallback',()=>{
   assert.match(html,/SHIFT 加速/);
   assert.match(html,/小车当前位置/);
 });
+test('handbook publishes every board and stays readable without client-side rendering',()=>{
+  const html=handbook();
+  assert.equal((html.match(/id="ch-\d"/g)||[]).length,5);
+  const boards=[...html.matchAll(/assets\/handbook\/([\w-]+)\.svg/g)].map(m=>m[1]);
+  assert.equal(boards.length,16);
+  assert.equal(new Set(boards).size,16);
+  for(const id of boards)assert.ok(existsSync(resolve(`assets/handbook/${id}.svg`)),id);
+  for(const n of ['ch-1','ch-2','ch-3','ch-4','ch-5'])assert.ok(html.includes(`id="${n}"`),n);
+  assert.match(html,/assets\/handbook\/cover\.jpg/);
+  assert.equal((html.match(/<h1\b/g)||[]).length,1);
+  assert.ok(!/wvixbzgc0u7|feishu\.cn/.test(html));
+});
+test('handbook is reachable from the landing page, nav and resume',()=>{
+  for(const html of [landing(),resume(),projectPage('agent-evaluation')])assert.match(html,/href="\/handbook\/"/);
+});
+
 test('built routes are static and the /resume alias is identical',()=>{
   const direct=readFileSync('dist/resume.html','utf8');
   assert.equal(direct,readFileSync('dist/resume/index.html','utf8'));
+  assert.equal(readFileSync('dist/handbook.html','utf8'),readFileSync('dist/handbook/index.html','utf8'));
+  assert.ok(!readFileSync('dist/handbook.html','utf8').includes('<!--PAGE-->'));
   for(const p of projects){const html=readFileSync(`dist/projects/${p.id}.html`,'utf8');assert.ok(html.includes(p.title));assert.ok(!html.includes('<!--PAGE-->'));}
   assert.ok(!readFileSync('dist/index.html','utf8').includes('<!--PAGE-->'));
 });

@@ -1,0 +1,74 @@
+<svg role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 554"  font-family="Noto Sans SC, PingFang SC, Helvetica, sans-serif">
+<rect x="0" y="0" width="960" height="554" rx="8" fill="#F5F5F5" stroke="none" stroke-width="0"/>
+<text x="40" y="46" font-size="10" fill="#BF4520" text-anchor="start" font-weight="600" letter-spacing="0.18em">AI+ VS AI NATIVE</text>
+<text x="40" y="78" font-size="22" fill="#2D3142" text-anchor="start" font-weight="600">一个装修旧房子，一个按智能重新盖</text>
+<text x="40" y="102" font-size="13" fill="#5A6580" text-anchor="start" font-weight="400">把 AI 拿掉，产品还在吗？</text>
+<line x1="40" y1="122" x2="920" y2="122" stroke="#DDDEE0" stroke-width="1"/>
+<rect x="40" y="146" width="400" height="380" rx="8" fill="none" stroke="#DDDEE0" stroke-width="1"/>
+<text x="60" y="176" font-size="10" fill="#4F5D75" text-anchor="start" font-weight="600" letter-spacing="0.18em">BEFORE</text>
+<text x="116.8" y="177" font-size="13" fill="#2D3142" text-anchor="start" font-weight="600">AI+</text>
+<text x="60" y="200" font-size="12" fill="#5A6580" text-anchor="start" font-weight="400">流程不变，AI 是其中一个功能</text>
+<rect x="80" y="222" width="176" height="40" rx="6" fill="#F5F5F5" stroke="none" stroke-width="0"/>
+<rect x="80" y="222" width="176" height="40" rx="6" fill="#EFEFF0" stroke="#B9BABF" stroke-width="1"/>
+<text x="168.0" y="247.0" font-size="14" fill="#2D3142" text-anchor="middle" font-weight="600">打开 App</text>
+<path d="M 168 262 L 168 274" fill="none" stroke="#BFC0C0" stroke-width="1.2"/>
+<polygon points="168.0,280.0 164.2,273.0 171.8,273.0" fill="#BFC0C0"/>
+<rect x="80" y="280" width="176" height="40" rx="6" fill="#F5F5F5" stroke="none" stroke-width="0"/>
+<rect x="80" y="280" width="176" height="40" rx="6" fill="#EFEFF0" stroke="#B9BABF" stroke-width="1"/>
+<text x="168.0" y="305.0" font-size="14" fill="#2D3142" text-anchor="middle" font-weight="600">找到入口</text>
+<path d="M 168 320 L 168 332" fill="none" stroke="#BFC0C0" stroke-width="1.2"/>
+<polygon points="168.0,338.0 164.2,331.0 171.8,331.0" fill="#BFC0C0"/>
+<rect x="80" y="338" width="176" height="40" rx="6" fill="#F5F5F5" stroke="none" stroke-width="0"/>
+<rect x="80" y="338" width="176" height="40" rx="6" fill="#EFEFF0" stroke="#B9BABF" stroke-width="1"/>
+<text x="168.0" y="363.0" font-size="14" fill="#2D3142" text-anchor="middle" font-weight="600">填写筛选</text>
+<path d="M 168 378 L 168 390" fill="none" stroke="#BFC0C0" stroke-width="1.2"/>
+<polygon points="168.0,396.0 164.2,389.0 171.8,389.0" fill="#BFC0C0"/>
+<rect x="80" y="396" width="176" height="40" rx="6" fill="#F5F5F5" stroke="none" stroke-width="0"/>
+<rect x="80" y="396" width="176" height="40" rx="6" fill="#EFEFF0" stroke="#B9BABF" stroke-width="1"/>
+<text x="168.0" y="421.0" font-size="14" fill="#2D3142" text-anchor="middle" font-weight="600">比较结果</text>
+<path d="M 168 436 L 168 448" fill="none" stroke="#BFC0C0" stroke-width="1.2"/>
+<polygon points="168.0,454.0 164.2,447.0 171.8,447.0" fill="#BFC0C0"/>
+<rect x="80" y="454" width="176" height="40" rx="6" fill="#F5F5F5" stroke="none" stroke-width="0"/>
+<rect x="80" y="454" width="176" height="40" rx="6" fill="#EFEFF0" stroke="#B9BABF" stroke-width="1"/>
+<text x="168.0" y="479.0" font-size="14" fill="#2D3142" text-anchor="middle" font-weight="600">下单确认</text>
+<path d="M 256 358 L 296 358" fill="none" stroke="#BFC0C0" stroke-width="1" stroke-dasharray="4 3"/>
+<rect x="296" y="338" width="120" height="40" rx="6" fill="#F5F5F5" stroke="none" stroke-width="0"/>
+<rect x="296" y="338" width="120" height="40" rx="6" fill="#F5F5F5" stroke="#CDCED3" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="356.0" y="362.5" font-size="13" fill="#2D3142" text-anchor="middle" font-weight="600">AI 帮你写</text>
+<text x="80" y="508" font-size="12" fill="#5A6580" text-anchor="start" font-weight="400">用户还在一步步走流程</text>
+<rect x="480" y="146" width="440" height="380" rx="8" fill="none" stroke="#DDDEE0" stroke-width="1"/>
+<text x="500" y="176" font-size="10" fill="#BF4520" text-anchor="start" font-weight="600" letter-spacing="0.18em">AFTER</text>
+<text x="549.0" y="177" font-size="13" fill="#2D3142" text-anchor="start" font-weight="600">AI Native</text>
+<text x="500" y="200" font-size="12" fill="#5A6580" text-anchor="start" font-weight="400">流程消失，AI 是底座</text>
+<rect x="540" y="222" width="320" height="44" rx="6" fill="#F5F5F5" stroke="none" stroke-width="0"/>
+<rect x="540" y="222" width="320" height="44" rx="6" fill="#E4E6E8" stroke="#5A6580" stroke-width="1"/>
+<text x="700.0" y="249.0" font-size="14" fill="#2D3142" text-anchor="middle" font-weight="600">“下周五去上海，订个靠谱的酒店”</text>
+<path d="M 700 266 L 700 296" fill="none" stroke="#4F5D75" stroke-width="1.2"/>
+<polygon points="700.0,302.0 696.1,295.0 703.9,295.0" fill="#4F5D75"/>
+<rect x="512" y="314" width="76" height="30" rx="6" fill="#F5F5F5" stroke="none" stroke-width="0"/>
+<rect x="512" y="314" width="76" height="30" rx="6" fill="#EBEBEC" stroke="#4F5D75" stroke-width="1"/>
+<text x="550.0" y="333.5" font-size="13" fill="#2D3142" text-anchor="middle" font-weight="600">日历</text>
+<line x1="588" y1="329" x2="620" y2="329" stroke="#BFC0C0" stroke-width="1"/>
+<rect x="512" y="362" width="76" height="30" rx="6" fill="#F5F5F5" stroke="none" stroke-width="0"/>
+<rect x="512" y="362" width="76" height="30" rx="6" fill="#EBEBEC" stroke="#4F5D75" stroke-width="1"/>
+<text x="550.0" y="381.5" font-size="13" fill="#2D3142" text-anchor="middle" font-weight="600">偏好</text>
+<line x1="588" y1="377" x2="620" y2="377" stroke="#BFC0C0" stroke-width="1"/>
+<rect x="812" y="314" width="76" height="30" rx="6" fill="#F5F5F5" stroke="none" stroke-width="0"/>
+<rect x="812" y="314" width="76" height="30" rx="6" fill="#EBEBEC" stroke="#4F5D75" stroke-width="1"/>
+<text x="850.0" y="333.5" font-size="13" fill="#2D3142" text-anchor="middle" font-weight="600">比价</text>
+<line x1="780" y1="329" x2="812" y2="329" stroke="#BFC0C0" stroke-width="1"/>
+<rect x="812" y="362" width="76" height="30" rx="6" fill="#F5F5F5" stroke="none" stroke-width="0"/>
+<rect x="812" y="362" width="76" height="30" rx="6" fill="#EBEBEC" stroke="#4F5D75" stroke-width="1"/>
+<text x="850.0" y="381.5" font-size="13" fill="#2D3142" text-anchor="middle" font-weight="600">授权</text>
+<line x1="780" y1="377" x2="812" y2="377" stroke="#BFC0C0" stroke-width="1"/>
+<rect x="620" y="302" width="160" height="104" rx="6" fill="#F5F5F5" stroke="none" stroke-width="0"/>
+<rect x="620" y="302" width="160" height="104" rx="6" fill="#F6E9E4" stroke="#BF4520" stroke-width="1.2"/>
+<text x="700.0" y="350.5" font-size="17" fill="#2D3142" text-anchor="middle" font-weight="600">Agent</text>
+<text x="700.0" y="370.5" font-size="12" fill="#5A6580" text-anchor="middle" font-weight="400">记忆和工具</text>
+<path d="M 700 406 L 700 432" fill="none" stroke="#4F5D75" stroke-width="1.2"/>
+<polygon points="700.0,438.0 696.1,431.0 703.9,431.0" fill="#4F5D75"/>
+<rect x="560" y="438" width="280" height="44" rx="6" fill="#F5F5F5" stroke="none" stroke-width="0"/>
+<rect x="560" y="438" width="280" height="44" rx="6" fill="#FFFFFF" stroke="#2D3142" stroke-width="1"/>
+<text x="700.0" y="465.0" font-size="14" fill="#2D3142" text-anchor="middle" font-weight="600">订好了，发你确认一下</text>
+<text x="500" y="508" font-size="12" fill="#5A6580" text-anchor="start" font-weight="400">用户只说目标，拿到结果</text>
+</svg>

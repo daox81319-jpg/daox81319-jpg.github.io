@@ -1,0 +1,29 @@
+<svg role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 346"  font-family="Noto Sans SC, PingFang SC, Helvetica, sans-serif">
+<rect x="0" y="0" width="960" height="346" rx="8" fill="#F5F5F5" stroke="none" stroke-width="0"/>
+<text x="40" y="46" font-size="10" fill="#BF4520" text-anchor="start" font-weight="600" letter-spacing="0.18em">WHY AUTOMATE</text>
+<text x="40" y="78" font-size="22" fill="#2D3142" text-anchor="start" font-weight="600">人工评测的账，和两个试点</text>
+<text x="40" y="102" font-size="13" fill="#5A6580" text-anchor="start" font-weight="400">PA 场景的评测量，靠人堆不出来</text>
+<line x1="40" y1="122" x2="920" y2="122" stroke="#DDDEE0" stroke-width="1"/>
+<rect x="40" y="150" width="152" height="112" rx="6" fill="#FFFFFF" stroke="#2D3142" stroke-width="1"/>
+<text x="56" y="206" font-size="30" fill="#2D3142" text-anchor="start" font-weight="600">6 人日</text>
+<text x="56" y="238" font-size="12" fill="#5A6580" text-anchor="start" font-weight="400">单个 MCP 评测一次</text>
+<text x="212" y="214" font-size="22" fill="#4F5D75" text-anchor="middle" font-weight="400">×</text>
+<rect x="232" y="150" width="152" height="112" rx="6" fill="#FFFFFF" stroke="#2D3142" stroke-width="1"/>
+<text x="248" y="206" font-size="30" fill="#2D3142" text-anchor="start" font-weight="600">100+</text>
+<text x="248" y="238" font-size="12" fill="#5A6580" text-anchor="start" font-weight="400">待回归的 MCP</text>
+<text x="404" y="214" font-size="22" fill="#4F5D75" text-anchor="middle" font-weight="400">=</text>
+<rect x="424" y="150" width="168" height="112" rx="6" fill="#F6E9E4" stroke="#BF4520" stroke-width="1.2"/>
+<text x="440" y="206" font-size="30" fill="#BF4520" text-anchor="start" font-weight="600">600 人日</text>
+<text x="440" y="238" font-size="12" fill="#5A6580" text-anchor="start" font-weight="400">全量回归一遍</text>
+<line x1="620" y1="150" x2="620" y2="262" stroke="#DDDEE0" stroke-width="1"/>
+<rect x="648" y="150" width="124" height="112" rx="6" fill="#FFFFFF" stroke="#2D3142" stroke-width="1"/>
+<text x="664" y="206" font-size="26" fill="#2D3142" text-anchor="start" font-weight="600">5 人日</text>
+<text x="664" y="238" font-size="12" fill="#5A6580" text-anchor="start" font-weight="400">每个试点每次省下</text>
+<rect x="788" y="150" width="132" height="112" rx="6" fill="#FFFFFF" stroke="#2D3142" stroke-width="1"/>
+<text x="804" y="206" font-size="26" fill="#2D3142" text-anchor="start" font-weight="600">91%</text>
+<text x="804" y="238" font-size="12" fill="#5A6580" text-anchor="start" font-weight="400">携程 MCP 人机一致</text>
+<text x="40" y="296" font-size="10" fill="#4F5D75" text-anchor="start" font-weight="600" letter-spacing="0.18em">MANUAL</text>
+<text x="648" y="296" font-size="10" fill="#4F5D75" text-anchor="start" font-weight="600" letter-spacing="0.18em">PILOTS</text>
+<text x="40" y="318" font-size="12" fill="#5A6580" text-anchor="start" font-weight="400">人工评测的成本随功能线性增长</text>
+<text x="648" y="318" font-size="12" fill="#5A6580" text-anchor="start" font-weight="400">Step Studio Builder 一致率 92.8%</text>
+</svg>

@@ -1,0 +1,37 @@
+<svg role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 466"  font-family="Noto Sans SC, PingFang SC, Helvetica, sans-serif">
+<rect x="0" y="0" width="960" height="466" rx="8" fill="#F5F5F5" stroke="none" stroke-width="0"/>
+<text x="40" y="46" font-size="10" fill="#BF4520" text-anchor="start" font-weight="600" letter-spacing="0.18em">TRUST</text>
+<text x="40" y="78" font-size="22" fill="#2D3142" text-anchor="start" font-weight="600">信任是一级一级攒的</text>
+<text x="40" y="102" font-size="13" fill="#5A6580" text-anchor="start" font-weight="400">每往上一级，都靠上一级攒下的稳定表现</text>
+<line x1="40" y1="122" x2="920" y2="122" stroke="#DDDEE0" stroke-width="1"/>
+<rect x="40.0" y="330" width="164" height="100" rx="6" fill="#FFFFFF" stroke="#2D3142" stroke-width="1"/>
+<rect x="52.0" y="342" width="40" height="16" rx="2" fill="none" stroke="#4F5D75" stroke-width="0.8"/>
+<text x="71.5" y="353.5" font-size="9" fill="#4F5D75" text-anchor="middle" font-weight="500" letter-spacing="0.12em">LV 1</text>
+<text x="52.0" y="386" font-size="15" fill="#2D3142" text-anchor="start" font-weight="600">查信息</text>
+<text x="52.0" y="408" font-size="12" fill="#5A6580" text-anchor="start" font-weight="400">只读，不碰账户</text>
+<rect x="219.0" y="290" width="164" height="140" rx="6" fill="#FFFFFF" stroke="#2D3142" stroke-width="1"/>
+<rect x="231.0" y="302" width="40" height="16" rx="2" fill="none" stroke="#4F5D75" stroke-width="0.8"/>
+<text x="250.5" y="313.5" font-size="9" fill="#4F5D75" text-anchor="middle" font-weight="500" letter-spacing="0.12em">LV 2</text>
+<text x="231.0" y="346" font-size="15" fill="#2D3142" text-anchor="start" font-weight="600">给建议</text>
+<text x="231.0" y="368" font-size="12" fill="#5A6580" text-anchor="start" font-weight="400">给选项，用户来选</text>
+<rect x="398.0" y="250" width="164" height="180" rx="6" fill="#FFFFFF" stroke="#2D3142" stroke-width="1"/>
+<rect x="410.0" y="262" width="40" height="16" rx="2" fill="none" stroke="#4F5D75" stroke-width="0.8"/>
+<text x="429.5" y="273.5" font-size="9" fill="#4F5D75" text-anchor="middle" font-weight="500" letter-spacing="0.12em">LV 3</text>
+<text x="410.0" y="306" font-size="15" fill="#2D3142" text-anchor="start" font-weight="600">填表单</text>
+<text x="410.0" y="328" font-size="12" fill="#5A6580" text-anchor="start" font-weight="400">写进去，但不提交</text>
+<rect x="577.0" y="210" width="164" height="220" rx="6" fill="#FFFFFF" stroke="#2D3142" stroke-width="1"/>
+<rect x="589.0" y="222" width="40" height="16" rx="2" fill="none" stroke="#4F5D75" stroke-width="0.8"/>
+<text x="608.5" y="233.5" font-size="9" fill="#4F5D75" text-anchor="middle" font-weight="500" letter-spacing="0.12em">LV 4</text>
+<text x="589.0" y="266" font-size="15" fill="#2D3142" text-anchor="start" font-weight="600">代操作</text>
+<text x="589.0" y="288" font-size="12" fill="#5A6580" text-anchor="start" font-weight="400">提交前停一下</text>
+<rect x="756.0" y="170" width="164" height="260" rx="6" fill="#F6E9E4" stroke="#BF4520" stroke-width="1.2"/>
+<rect x="768.0" y="182" width="40" height="16" rx="2" fill="none" stroke="#BF4520" stroke-width="0.8"/>
+<text x="787.5" y="193.5" font-size="9" fill="#BF4520" text-anchor="middle" font-weight="500" letter-spacing="0.12em">LV 5</text>
+<text x="768.0" y="226" font-size="15" fill="#2D3142" text-anchor="start" font-weight="600">外发 · 付款 · 删除</text>
+<text x="768.0" y="248" font-size="12" fill="#5A6580" text-anchor="start" font-weight="400">每次都要用户授权</text>
+<line x1="40" y1="430" x2="920" y2="430" stroke="#BFC0C0" stroke-width="1"/>
+<path d="M 60 148 L 894 148" fill="none" stroke="#5A6580" stroke-width="1.2" stroke-dasharray="5 4"/>
+<polygon points="900.0,148.0 893.0,144.2 893.0,151.8" fill="#5A6580"/>
+<rect x="426.0" y="134" width="108" height="20" rx="2" fill="#F5F5F5" stroke="none" stroke-width="0"/>
+<text x="480" y="149" font-size="12" fill="#5A6580" text-anchor="middle" font-weight="500">委托范围慢慢扩大</text>
+</svg>

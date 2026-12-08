@@ -1,0 +1,51 @@
+<svg role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420"  font-family="Noto Sans SC, PingFang SC, Helvetica, sans-serif">
+<rect x="0" y="0" width="960" height="420" rx="8" fill="#F5F5F5" stroke="none" stroke-width="0"/>
+<text x="40" y="46" font-size="10" fill="#BF4520" text-anchor="start" font-weight="600" letter-spacing="0.18em">CALIBRATION</text>
+<text x="40" y="78" font-size="22" fill="#2D3142" text-anchor="start" font-weight="600">人机一致性怎么提</text>
+<text x="40" y="102" font-size="13" fill="#5A6580" text-anchor="start" font-weight="400">人工分是尺，机器分去对它</text>
+<line x1="40" y1="122" x2="920" y2="122" stroke="#DDDEE0" stroke-width="1"/>
+<rect x="40.0" y="152" width="160" height="68" rx="6" fill="#F5F5F5" stroke="none" stroke-width="0"/>
+<rect x="40.0" y="152" width="160" height="68" rx="6" fill="#EBEBEC" stroke="#4F5D75" stroke-width="1"/>
+<text x="120.0" y="181.5" font-size="15" fill="#2D3142" text-anchor="middle" font-weight="600">人工标注</text>
+<text x="120.0" y="201.5" font-size="12" fill="#5A6580" text-anchor="middle" font-weight="400">形成基准分</text>
+<path d="M 200.0 186 L 214.0 186" fill="none" stroke="#4F5D75" stroke-width="1.2"/>
+<polygon points="220.0,186.0 213.0,182.2 213.0,189.8" fill="#4F5D75"/>
+<rect x="220.0" y="152" width="160" height="68" rx="6" fill="#F5F5F5" stroke="none" stroke-width="0"/>
+<rect x="220.0" y="152" width="160" height="68" rx="6" fill="#FFFFFF" stroke="#2D3142" stroke-width="1"/>
+<text x="300.0" y="181.5" font-size="15" fill="#2D3142" text-anchor="middle" font-weight="600">对照比较</text>
+<text x="300.0" y="201.5" font-size="12" fill="#5A6580" text-anchor="middle" font-weight="400">同一份结果比两个分</text>
+<path d="M 380.0 186 L 394.0 186" fill="none" stroke="#4F5D75" stroke-width="1.2"/>
+<polygon points="400.0,186.0 393.0,182.2 393.0,189.8" fill="#4F5D75"/>
+<rect x="400.0" y="152" width="160" height="68" rx="6" fill="#F5F5F5" stroke="none" stroke-width="0"/>
+<rect x="400.0" y="152" width="160" height="68" rx="6" fill="#F6E9E4" stroke="#BF4520" stroke-width="1.2"/>
+<text x="480.0" y="181.5" font-size="15" fill="#2D3142" text-anchor="middle" font-weight="600">找不一致</text>
+<text x="480.0" y="201.5" font-size="12" fill="#5A6580" text-anchor="middle" font-weight="400">先看 Rubric</text>
+<path d="M 560.0 186 L 574.0 186" fill="none" stroke="#4F5D75" stroke-width="1.2"/>
+<polygon points="580.0,186.0 573.0,182.2 573.0,189.8" fill="#4F5D75"/>
+<rect x="580.0" y="152" width="160" height="68" rx="6" fill="#F5F5F5" stroke="none" stroke-width="0"/>
+<rect x="580.0" y="152" width="160" height="68" rx="6" fill="#FFFFFF" stroke="#2D3142" stroke-width="1"/>
+<text x="660.0" y="181.5" font-size="15" fill="#2D3142" text-anchor="middle" font-weight="600">优化迭代</text>
+<text x="660.0" y="201.5" font-size="12" fill="#5A6580" text-anchor="middle" font-weight="400">PE · 裁判 · 编排</text>
+<path d="M 740.0 186 L 754.0 186" fill="none" stroke="#4F5D75" stroke-width="1.2"/>
+<polygon points="760.0,186.0 753.0,182.2 753.0,189.8" fill="#4F5D75"/>
+<rect x="760.0" y="152" width="160" height="68" rx="6" fill="#F5F5F5" stroke="none" stroke-width="0"/>
+<rect x="760.0" y="152" width="160" height="68" rx="6" fill="#FFFFFF" stroke="#2D3142" stroke-width="1"/>
+<text x="840.0" y="181.5" font-size="15" fill="#2D3142" text-anchor="middle" font-weight="600">持续监测</text>
+<text x="840.0" y="201.5" font-size="12" fill="#5A6580" text-anchor="middle" font-weight="400">达标启用，季度回归</text>
+<path d="M 660.0 220 L 660.0 248.0 Q 660.0 256 652.0 256.0 L 308.0 256.0 Q 300.0 256 300.0 248.0 L 300.0 226" fill="none" stroke="#4F5D75" stroke-width="1.2" stroke-dasharray="5 4"/>
+<polygon points="300.0,220.0 296.1,227.0 303.9,227.0" fill="#4F5D75"/>
+<rect x="438.0" y="242" width="84" height="20" rx="2" fill="#F5F5F5" stroke="none" stroke-width="0"/>
+<text x="480.0" y="257" font-size="12" fill="#5A6580" text-anchor="middle" font-weight="500">改完再比一次</text>
+<text x="40" y="304" font-size="10" fill="#4F5D75" text-anchor="start" font-weight="600" letter-spacing="0.18em">THRESHOLD</text>
+<rect x="40.0" y="316" width="436.0" height="64" rx="6" fill="#EBEBEC" stroke="#4F5D75" stroke-width="1"/>
+<text x="54.0" y="344" font-size="14" fill="#2D3142" text-anchor="start" font-weight="600">低于 90%</text>
+<text x="54.0" y="364" font-size="12" fill="#5A6580" text-anchor="start" font-weight="400">机评只给人工做参考</text>
+<rect x="480.0" y="316" width="216.0" height="64" rx="6" fill="#F5F5F5" stroke="#CDCED3" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="494.0" y="344" font-size="14" fill="#2D3142" text-anchor="start" font-weight="600">90% 到 95%</text>
+<text x="494.0" y="364" font-size="12" fill="#5A6580" text-anchor="start" font-weight="400">经审核可降标，进入自动化</text>
+<rect x="700.0" y="316" width="216.0" height="64" rx="6" fill="#F6E9E4" stroke="#BF4520" stroke-width="1.2"/>
+<text x="714.0" y="344" font-size="14" fill="#2D3142" text-anchor="start" font-weight="600">95% 以上</text>
+<text x="714.0" y="364" font-size="12" fill="#5A6580" text-anchor="start" font-weight="400">Agent Level，自动出报告</text>
+<text x="478.0" y="402" font-size="12" fill="#4F5D75" text-anchor="middle" font-weight="600">90%</text>
+<text x="698.0" y="402" font-size="12" fill="#4F5D75" text-anchor="middle" font-weight="600">95%</text>
+</svg>

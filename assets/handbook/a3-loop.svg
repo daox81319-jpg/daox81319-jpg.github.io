@@ -1,0 +1,45 @@
+<svg role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 595"  font-family="Noto Sans SC, PingFang SC, Helvetica, sans-serif">
+<rect x="0" y="0" width="960" height="595" rx="8" fill="#F5F5F5" stroke="none" stroke-width="0"/>
+<text x="40" y="46" font-size="10" fill="#BF4520" text-anchor="start" font-weight="600" letter-spacing="0.18em">OPERATING LOOP</text>
+<text x="40" y="78" font-size="22" fill="#2D3142" text-anchor="start" font-weight="600">AI Native PM 的工作循环</text>
+<text x="40" y="102" font-size="13" fill="#5A6580" text-anchor="start" font-weight="400">起点不是画原型，是先把任务丢给最强的模型</text>
+<line x1="40" y1="122" x2="920" y2="122" stroke="#DDDEE0" stroke-width="1"/>
+<path d="M 568.0 180.0 L 734.0 180.0 Q 742.0160702393148 180.0 742.0 188.0 L 742.0160702393148 273.28677106876" fill="none" stroke="#4F5D75" stroke-width="1.2"/>
+<polygon points="742.0,279.3 738.2,272.3 745.9,272.3" fill="#4F5D75"/>
+<path d="M 742.0160702393148 343.28677106876 L 742.0 517.7 Q 742.0160702393148 523.71322893124 736.0 523.7 L 735.9348370065763 523.71322893124" fill="none" stroke="#4F5D75" stroke-width="1.2"/>
+<polygon points="729.9,523.7 736.9,519.9 736.9,527.6" fill="#4F5D75"/>
+<path d="M 553.9348370065763 523.71322893124 L 412.06516299342366 523.71322893124" fill="none" stroke="#4F5D75" stroke-width="1.2"/>
+<polygon points="406.1,523.7 413.1,519.9 413.1,527.6" fill="#4F5D75"/>
+<path d="M 230.06516299342366 523.71322893124 L 224.0 523.7 Q 217.98392976068516 523.71322893124 218.0 517.7 L 217.98392976068516 349.28677106876" fill="none" stroke="#4F5D75" stroke-width="1.2"/>
+<polygon points="218.0,343.3 214.1,350.3 221.8,350.3" fill="#4F5D75"/>
+<path d="M 217.98392976068516 279.28677106876 L 218.0 188.0 Q 217.98392976068516 180.0 226.0 180.0 L 386.0 180.0" fill="none" stroke="#4F5D75" stroke-width="1.2"/>
+<polygon points="392.0,180.0 385.0,176.2 385.0,183.8" fill="#4F5D75"/>
+<path d="M 480 212.0 L 480 320.0" fill="none" stroke="#5A6580" stroke-width="1" stroke-dasharray="5 4"/>
+<polygon points="480.0,326.0 476.1,319.0 483.9,319.0" fill="#5A6580"/>
+<rect x="392.0" y="148.0" width="176" height="64" rx="6" fill="#F5F5F5" stroke="none" stroke-width="0"/>
+<rect x="392.0" y="148.0" width="176" height="64" rx="6" fill="#FFFFFF" stroke="#2D3142" stroke-width="1"/>
+<text x="480.0" y="175.5" font-size="15" fill="#2D3142" text-anchor="middle" font-weight="600">亲手试</text>
+<text x="480.0" y="195.5" font-size="12" fill="#5A6580" text-anchor="middle" font-weight="400">真实任务丢给最强模型</text>
+<rect x="654.0160702393148" y="279.28677106876" width="176" height="64" rx="6" fill="#F5F5F5" stroke="none" stroke-width="0"/>
+<rect x="654.0160702393148" y="279.28677106876" width="176" height="64" rx="6" fill="#FFFFFF" stroke="#2D3142" stroke-width="1"/>
+<text x="742.0160702393148" y="306.78677106876" font-size="15" fill="#2D3142" text-anchor="middle" font-weight="600">找边界</text>
+<text x="742.0160702393148" y="326.78677106876" font-size="12" fill="#5A6580" text-anchor="middle" font-weight="400">稳、偶尔、不行</text>
+<rect x="553.9348370065763" y="491.71322893124" width="176" height="64" rx="6" fill="#F5F5F5" stroke="none" stroke-width="0"/>
+<rect x="553.9348370065763" y="491.71322893124" width="176" height="64" rx="6" fill="#F6E9E4" stroke="#BF4520" stroke-width="1.2"/>
+<text x="641.9348370065763" y="519.21322893124" font-size="15" fill="#2D3142" text-anchor="middle" font-weight="600">写评测集</text>
+<text x="641.9348370065763" y="539.21322893124" font-size="12" fill="#5A6580" text-anchor="middle" font-weight="400">用户原话和做对的样子</text>
+<rect x="230.06516299342366" y="491.71322893124" width="176" height="64" rx="6" fill="#F5F5F5" stroke="none" stroke-width="0"/>
+<rect x="230.06516299342366" y="491.71322893124" width="176" height="64" rx="6" fill="#FFFFFF" stroke="#2D3142" stroke-width="1"/>
+<text x="318.06516299342366" y="519.21322893124" font-size="15" fill="#2D3142" text-anchor="middle" font-weight="600">设计兜底</text>
+<text x="318.06516299342366" y="539.21322893124" font-size="12" fill="#5A6580" text-anchor="middle" font-weight="400">停下问、说做不到、交给人</text>
+<rect x="129.98392976068516" y="279.28677106876" width="176" height="64" rx="6" fill="#F5F5F5" stroke="none" stroke-width="0"/>
+<rect x="129.98392976068516" y="279.28677106876" width="176" height="64" rx="6" fill="#FFFFFF" stroke="#2D3142" stroke-width="1"/>
+<text x="217.98392976068516" y="306.78677106876" font-size="15" fill="#2D3142" text-anchor="middle" font-weight="600">看数据</text>
+<text x="217.98392976068516" y="326.78677106876" font-size="12" fill="#5A6580" text-anchor="middle" font-weight="400">真实用户的成功和失败</text>
+<rect x="388.0" y="326.0" width="184" height="88" rx="6" fill="#F5F5F5" stroke="none" stroke-width="0"/>
+<rect x="388.0" y="326.0" width="184" height="88" rx="6" fill="#EBEBEC" stroke="#4F5D75" stroke-width="1"/>
+<rect x="400.0" y="338.0" width="72" height="16" rx="2" fill="none" stroke="#4F5D75" stroke-width="0.8"/>
+<text x="435.5" y="349.5" font-size="9" fill="#4F5D75" text-anchor="middle" font-weight="500" letter-spacing="0.12em">ROUND N+1</text>
+<text x="480.0" y="379.5" font-size="15" fill="#2D3142" text-anchor="middle" font-weight="600">模型升级</text>
+<text x="480.0" y="399.5" font-size="12" fill="#5A6580" text-anchor="middle" font-weight="400">整圈重来一遍</text>
+</svg>

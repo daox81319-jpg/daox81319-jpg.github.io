@@ -1,0 +1,31 @@
+<svg role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 468"  font-family="Noto Sans SC, PingFang SC, Helvetica, sans-serif">
+<rect x="0" y="0" width="960" height="468" rx="8" fill="#F5F5F5" stroke="none" stroke-width="0"/>
+<text x="40" y="46" font-size="10" fill="#BF4520" text-anchor="start" font-weight="600" letter-spacing="0.18em">BENCHMARK</text>
+<text x="40" y="78" font-size="22" fill="#2D3142" text-anchor="start" font-weight="600">评测集要放在能力曲线前面</text>
+<text x="40" y="102" font-size="13" fill="#5A6580" text-anchor="start" font-weight="400">太难没有信号，太简单很快被刷满</text>
+<line x1="40" y1="122" x2="920" y2="122" stroke="#DDDEE0" stroke-width="1"/>
+<line x1="100" y1="220" x2="900" y2="220" stroke="#DDDEE0" stroke-width="1" stroke-dasharray="2 4"/>
+<line x1="100" y1="280" x2="900" y2="280" stroke="#DDDEE0" stroke-width="1" stroke-dasharray="2 4"/>
+<line x1="100" y1="340" x2="900" y2="340" stroke="#DDDEE0" stroke-width="1" stroke-dasharray="2 4"/>
+<line x1="100" y1="420" x2="910" y2="420" stroke="#2D3142" stroke-width="1.2"/>
+<polygon points="916.0,420.0 909.0,416.1 909.0,423.9" fill="#2D3142"/>
+<line x1="100" y1="420" x2="100" y2="150" stroke="#2D3142" stroke-width="1.2"/>
+<polygon points="100.0,144.0 96.2,151.0 103.8,151.0" fill="#2D3142"/>
+<text x="916" y="446" font-size="12" fill="#5A6580" text-anchor="end" font-weight="500">时间</text>
+<text x="112" y="154" font-size="12" fill="#5A6580" text-anchor="start" font-weight="500">难度 / 能力</text>
+<path d="M 100 360 C 420 348, 660 290, 900 200" fill="none" stroke="#2D3142" stroke-width="2"/>
+<path d="M 100 300 C 420 284, 660 214, 900 166" fill="none" stroke="#BF4520" stroke-width="2" stroke-dasharray="6 5"/>
+<rect x="808.0" y="235.88062109375" width="64" height="21" rx="2" fill="#F5F5F5" stroke="none" stroke-width="0"/>
+<text x="840" y="251.88062109375" font-size="13" fill="#2D3142" text-anchor="middle" font-weight="500">模型能力</text>
+<rect x="222.5" y="244.86443750000007" width="155" height="21" rx="2" fill="#F5F5F5" stroke="none" stroke-width="0"/>
+<text x="300" y="260.86443750000007" font-size="13" fill="#BF4520" text-anchor="middle" font-weight="500">我们的评测集：半步领先</text>
+<circle cx="200" cy="374" r="4" fill="#F5F5F5" stroke="#4F5D75" stroke-width="1.2"/>
+<circle cx="290" cy="366" r="4" fill="#F5F5F5" stroke="#4F5D75" stroke-width="1.2"/>
+<circle cx="380" cy="356" r="4" fill="#F5F5F5" stroke="#4F5D75" stroke-width="1.2"/>
+<circle cx="470" cy="341" r="4" fill="#F5F5F5" stroke="#4F5D75" stroke-width="1.2"/>
+<text x="335" y="397.29416796875006" font-size="12" fill="#5A6580" text-anchor="middle" font-weight="400">公开榜单：发布不久就被刷到曲线下面</text>
+<line x1="760" y1="202.8193359375" x2="760" y2="239.15771484375" stroke="#4F5D75" stroke-width="1"/>
+<polygon points="760.0,196.8 756.1,203.8 763.9,203.8" fill="#4F5D75"/>
+<polygon points="760.0,245.2 756.1,238.2 763.9,238.2" fill="#4F5D75"/>
+<text x="770" y="225.988525390625" font-size="12" fill="#4F5D75" text-anchor="start" font-weight="600">半步</text>
+</svg>

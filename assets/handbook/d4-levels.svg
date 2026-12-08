@@ -1,0 +1,104 @@
+<svg role="img" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 486"  font-family="Noto Sans SC, PingFang SC, Helvetica, sans-serif">
+<rect x="0" y="0" width="960" height="486" rx="8" fill="#F5F5F5" stroke="none" stroke-width="0"/>
+<text x="40" y="46" font-size="10" fill="#BF4520" text-anchor="start" font-weight="600" letter-spacing="0.18em">AUTOMATION LEVELS</text>
+<text x="40" y="78" font-size="22" fill="#2D3142" text-anchor="start" font-weight="600">自动化的三个级别</text>
+<text x="40" y="102" font-size="13" fill="#5A6580" text-anchor="start" font-weight="400">分级的依据是人机一致性，不是能不能跑起来</text>
+<line x1="40" y1="122" x2="920" y2="122" stroke="#DDDEE0" stroke-width="1"/>
+<text x="300.0" y="162" font-size="12" fill="#5A6580" text-anchor="middle" font-weight="500">评测集</text>
+<text x="436.0" y="162" font-size="12" fill="#5A6580" text-anchor="middle" font-weight="500">运行</text>
+<text x="572.0" y="162" font-size="12" fill="#5A6580" text-anchor="middle" font-weight="500">评分</text>
+<text x="708.0" y="162" font-size="12" fill="#5A6580" text-anchor="middle" font-weight="500">审核</text>
+<text x="844.0" y="162" font-size="12" fill="#5A6580" text-anchor="middle" font-weight="500">报告</text>
+<rect x="40" y="188" width="27" height="16" rx="2" fill="none" stroke="#4F5D75" stroke-width="0.8"/>
+<text x="53.0" y="199.5" font-size="9" fill="#4F5D75" text-anchor="middle" font-weight="500" letter-spacing="0.12em">L0</text>
+<text x="40" y="226" font-size="16" fill="#2D3142" text-anchor="start" font-weight="600">Human</text>
+<text x="40" y="246" font-size="12" fill="#5A6580" text-anchor="start" font-weight="400">全人工</text>
+<rect x="240" y="192" width="120" height="48" rx="6" fill="#F5F5F5" stroke="none" stroke-width="0"/>
+<rect x="240" y="192" width="120" height="48" rx="6" fill="#EBEBEC" stroke="#4F5D75" stroke-width="1"/>
+<text x="300.0" y="221.0" font-size="14" fill="#2D3142" text-anchor="middle" font-weight="600">人工</text>
+<path d="M 360 216 L 370 216" fill="none" stroke="#BFC0C0" stroke-width="1.2"/>
+<polygon points="376.0,216.0 369.0,212.2 369.0,219.8" fill="#BFC0C0"/>
+<rect x="376" y="192" width="120" height="48" rx="6" fill="#F5F5F5" stroke="none" stroke-width="0"/>
+<rect x="376" y="192" width="120" height="48" rx="6" fill="#EBEBEC" stroke="#4F5D75" stroke-width="1"/>
+<text x="436.0" y="221.0" font-size="14" fill="#2D3142" text-anchor="middle" font-weight="600">人工</text>
+<path d="M 496 216 L 506 216" fill="none" stroke="#BFC0C0" stroke-width="1.2"/>
+<polygon points="512.0,216.0 505.0,212.2 505.0,219.8" fill="#BFC0C0"/>
+<rect x="512" y="192" width="120" height="48" rx="6" fill="#F5F5F5" stroke="none" stroke-width="0"/>
+<rect x="512" y="192" width="120" height="48" rx="6" fill="#EBEBEC" stroke="#4F5D75" stroke-width="1"/>
+<text x="572.0" y="221.0" font-size="14" fill="#2D3142" text-anchor="middle" font-weight="600">人工</text>
+<path d="M 632 216 L 642 216" fill="none" stroke="#BFC0C0" stroke-width="1.2"/>
+<polygon points="648.0,216.0 641.0,212.2 641.0,219.8" fill="#BFC0C0"/>
+<rect x="648" y="192" width="120" height="48" rx="6" fill="#F5F5F5" stroke="none" stroke-width="0"/>
+<rect x="648" y="192" width="120" height="48" rx="6" fill="#EBEBEC" stroke="#4F5D75" stroke-width="1"/>
+<text x="708.0" y="221.0" font-size="14" fill="#2D3142" text-anchor="middle" font-weight="600">人工</text>
+<path d="M 768 216 L 778 216" fill="none" stroke="#BFC0C0" stroke-width="1.2"/>
+<polygon points="784.0,216.0 777.0,212.2 777.0,219.8" fill="#BFC0C0"/>
+<rect x="784" y="192" width="120" height="48" rx="6" fill="#F5F5F5" stroke="none" stroke-width="0"/>
+<rect x="784" y="192" width="120" height="48" rx="6" fill="#EBEBEC" stroke="#4F5D75" stroke-width="1"/>
+<text x="844.0" y="221.0" font-size="14" fill="#2D3142" text-anchor="middle" font-weight="600">人工</text>
+<line x1="40" y1="256" x2="920" y2="256" stroke="#DDDEE0" stroke-width="1"/>
+<rect x="40" y="272" width="27" height="16" rx="2" fill="none" stroke="#4F5D75" stroke-width="0.8"/>
+<text x="53.0" y="283.5" font-size="9" fill="#4F5D75" text-anchor="middle" font-weight="500" letter-spacing="0.12em">L1</text>
+<text x="40" y="310" font-size="16" fill="#2D3142" text-anchor="start" font-weight="600">Copilot</text>
+<text x="40" y="330" font-size="12" fill="#5A6580" text-anchor="start" font-weight="400">一致性 &lt; 95%</text>
+<rect x="240" y="276" width="120" height="48" rx="6" fill="#F5F5F5" stroke="none" stroke-width="0"/>
+<rect x="240" y="276" width="120" height="48" rx="6" fill="#EBEBEC" stroke="#4F5D75" stroke-width="1"/>
+<text x="300.0" y="305.0" font-size="14" fill="#2D3142" text-anchor="middle" font-weight="600">人工</text>
+<path d="M 360 300 L 370 300" fill="none" stroke="#BFC0C0" stroke-width="1.2"/>
+<polygon points="376.0,300.0 369.0,296.1 369.0,303.9" fill="#BFC0C0"/>
+<rect x="376" y="276" width="120" height="48" rx="6" fill="#F5F5F5" stroke="none" stroke-width="0"/>
+<rect x="376" y="276" width="120" height="48" rx="6" fill="#FFFFFF" stroke="#2D3142" stroke-width="1"/>
+<text x="436.0" y="305.0" font-size="14" fill="#2D3142" text-anchor="middle" font-weight="600">自动</text>
+<path d="M 496 300 L 506 300" fill="none" stroke="#BFC0C0" stroke-width="1.2"/>
+<polygon points="512.0,300.0 505.0,296.1 505.0,303.9" fill="#BFC0C0"/>
+<rect x="512" y="276" width="120" height="48" rx="6" fill="#F5F5F5" stroke="none" stroke-width="0"/>
+<rect x="512" y="276" width="120" height="48" rx="6" fill="#F5F5F5" stroke="#CDCED3" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="572.0" y="305.0" font-size="14" fill="#2D3142" text-anchor="middle" font-weight="600">人机协同</text>
+<path d="M 632 300 L 642 300" fill="none" stroke="#BFC0C0" stroke-width="1.2"/>
+<polygon points="648.0,300.0 641.0,296.1 641.0,303.9" fill="#BFC0C0"/>
+<rect x="648" y="276" width="120" height="48" rx="6" fill="#F5F5F5" stroke="none" stroke-width="0"/>
+<rect x="648" y="276" width="120" height="48" rx="6" fill="#EBEBEC" stroke="#4F5D75" stroke-width="1"/>
+<text x="708.0" y="305.0" font-size="14" fill="#2D3142" text-anchor="middle" font-weight="600">人工</text>
+<path d="M 768 300 L 778 300" fill="none" stroke="#BFC0C0" stroke-width="1.2"/>
+<polygon points="784.0,300.0 777.0,296.1 777.0,303.9" fill="#BFC0C0"/>
+<rect x="784" y="276" width="120" height="48" rx="6" fill="#F5F5F5" stroke="none" stroke-width="0"/>
+<rect x="784" y="276" width="120" height="48" rx="6" fill="#FFFFFF" stroke="#2D3142" stroke-width="1"/>
+<text x="844.0" y="305.0" font-size="14" fill="#2D3142" text-anchor="middle" font-weight="600">自动</text>
+<line x1="40" y1="340" x2="920" y2="340" stroke="#DDDEE0" stroke-width="1"/>
+<rect x="40" y="356" width="27" height="16" rx="2" fill="none" stroke="#BF4520" stroke-width="0.8"/>
+<text x="53.0" y="367.5" font-size="9" fill="#BF4520" text-anchor="middle" font-weight="500" letter-spacing="0.12em">L2</text>
+<text x="40" y="394" font-size="16" fill="#2D3142" text-anchor="start" font-weight="600">Agent</text>
+<text x="40" y="414" font-size="12" fill="#5A6580" text-anchor="start" font-weight="400">一致性 ≥ 95%</text>
+<rect x="240" y="360" width="120" height="48" rx="6" fill="#F5F5F5" stroke="none" stroke-width="0"/>
+<rect x="240" y="360" width="120" height="48" rx="6" fill="#EBEBEC" stroke="#4F5D75" stroke-width="1"/>
+<text x="300.0" y="389.0" font-size="14" fill="#2D3142" text-anchor="middle" font-weight="600">人工</text>
+<path d="M 360 384 L 370 384" fill="none" stroke="#BFC0C0" stroke-width="1.2"/>
+<polygon points="376.0,384.0 369.0,380.1 369.0,387.9" fill="#BFC0C0"/>
+<rect x="376" y="360" width="120" height="48" rx="6" fill="#F5F5F5" stroke="none" stroke-width="0"/>
+<rect x="376" y="360" width="120" height="48" rx="6" fill="#F6E9E4" stroke="#BF4520" stroke-width="1.2"/>
+<text x="436.0" y="389.0" font-size="14" fill="#2D3142" text-anchor="middle" font-weight="600">自动</text>
+<path d="M 496 384 L 506 384" fill="none" stroke="#BFC0C0" stroke-width="1.2"/>
+<polygon points="512.0,384.0 505.0,380.1 505.0,387.9" fill="#BFC0C0"/>
+<rect x="512" y="360" width="120" height="48" rx="6" fill="#F5F5F5" stroke="none" stroke-width="0"/>
+<rect x="512" y="360" width="120" height="48" rx="6" fill="#F6E9E4" stroke="#BF4520" stroke-width="1.2"/>
+<text x="572.0" y="389.0" font-size="14" fill="#2D3142" text-anchor="middle" font-weight="600">自动</text>
+<path d="M 632 384 L 642 384" fill="none" stroke="#BFC0C0" stroke-width="1.2"/>
+<polygon points="648.0,384.0 641.0,380.1 641.0,387.9" fill="#BFC0C0"/>
+<rect x="648" y="360" width="120" height="48" rx="6" fill="#F5F5F5" stroke="none" stroke-width="0"/>
+<rect x="648" y="360" width="120" height="48" rx="6" fill="#EBEBEC" stroke="#4F5D75" stroke-width="1"/>
+<text x="708.0" y="389.0" font-size="14" fill="#2D3142" text-anchor="middle" font-weight="600">人工</text>
+<path d="M 768 384 L 778 384" fill="none" stroke="#BFC0C0" stroke-width="1.2"/>
+<polygon points="784.0,384.0 777.0,380.1 777.0,387.9" fill="#BFC0C0"/>
+<rect x="784" y="360" width="120" height="48" rx="6" fill="#F5F5F5" stroke="none" stroke-width="0"/>
+<rect x="784" y="360" width="120" height="48" rx="6" fill="#FFFFFF" stroke="#2D3142" stroke-width="1"/>
+<text x="844.0" y="389.0" font-size="14" fill="#2D3142" text-anchor="middle" font-weight="600">自动</text>
+<line x1="40" y1="444" x2="920" y2="444" stroke="#DDDEE0" stroke-width="1"/>
+<rect x="40" y="452" width="20" height="12" rx="2" fill="#EBEBEC" stroke="#4F5D75" stroke-width="1"/>
+<text x="68" y="462" font-size="12" fill="#5A6580" text-anchor="start" font-weight="400">人做</text>
+<rect x="120" y="452" width="20" height="12" rx="2" fill="#FFFFFF" stroke="#2D3142" stroke-width="1"/>
+<text x="148" y="462" font-size="12" fill="#5A6580" text-anchor="start" font-weight="400">机器做</text>
+<rect x="212" y="452" width="20" height="12" rx="2" fill="#F5F5F5" stroke="#CDCED3" stroke-width="1" stroke-dasharray="4 3"/>
+<text x="240" y="462" font-size="12" fill="#5A6580" text-anchor="start" font-weight="400">机器给参考，人来定</text>
+<rect x="376" y="452" width="20" height="12" rx="2" fill="#F6E9E4" stroke="#BF4520" stroke-width="1"/>
+<text x="404" y="462" font-size="12" fill="#5A6580" text-anchor="start" font-weight="400">这一级的关键变化</text>
+</svg>

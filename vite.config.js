@@ -1,7 +1,7 @@
 import { defineConfig } from "vite";
 import { cpSync, mkdirSync } from "node:fs";
 import { resolve } from "node:path";
-import { landing, resume, projectPage, credits } from "./src/render.js";
+import { landing, resume, projectPage, credits, handbook } from "./src/render.js";
 import { projects } from "./src/content.js";
 const root = process.cwd();
 export default defineConfig({
@@ -16,6 +16,8 @@ export default defineConfig({
             ? resume()
             : name === "credits.html"
               ? credits()
+              : name === "handbook.html"
+                ? handbook()
               : ctx.path.includes("/projects/")
                 ? projectPage(name.replace(".html", ""))
                 : landing();
@@ -28,6 +30,8 @@ export default defineConfig({
             req.url?.split("?")[0] === "/resume"
           )
             req.url = "/resume.html";
+          if (req.url?.split("?")[0] === "/handbook/" || req.url?.split("?")[0] === "/handbook")
+            req.url = "/handbook.html";
           next();
         });
       },
@@ -37,9 +41,15 @@ export default defineConfig({
           recursive: true,
         });
         mkdirSync(resolve(root, "dist/resume"), { recursive: true });
+        mkdirSync(resolve(root, "dist/handbook"), { recursive: true });
         cpSync(
           resolve(root, "dist/resume.html"),
           resolve(root, "dist/resume/index.html"),
+          { recursive: true },
+        );
+        cpSync(
+          resolve(root, "dist/handbook.html"),
+          resolve(root, "dist/handbook/index.html"),
           { recursive: true },
         );
       },
@@ -59,6 +69,7 @@ export default defineConfig({
       input: [
         "index.html",
         "resume.html",
+        "handbook.html",
         "credits.html",
         ...projects.map((p) => `projects/${p.id}.html`),
       ].map((p) => resolve(root, p)),

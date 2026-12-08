@@ -1,6 +1,6 @@
 # Kai Loop Island · 孔琳凯的开放世界
 
-[开车探索](https://daox81319-jpg.github.io/) · [30 秒看懂我](https://daox81319-jpg.github.io/resume/)
+[开车探索](https://daox81319-jpg.github.io/) · [30 秒看懂我](https://daox81319-jpg.github.io/resume/) · [我的手册](https://daox81319-jpg.github.io/handbook/)
 
 原创低多边形个人小岛 + 彩色桌面式简历。Vite / Three.js / Rapier / GSAP / Howler，构建后为静态网页，由 GitHub Pages 发布。
 
@@ -25,13 +25,14 @@ npm run preview
 
 需要 Node.js 22.12+ 或 24，以及 Python 3（静态 HTML 检查）。推送到 main 后，官方 Pages 工作流构建、测试并发布 dist；不将构建目录加入版本控制。
 
-`src/content.js` 是世界、简历与项目页面的共享事实源；`src/render.js` 在构建时生成语义化 HTML。`/resume/` 与 `/resume.html` 都可以直接访问、刷新；不依赖客户端路由。关闭 JavaScript 或没有 WebGL 2 时，核心简历与项目仍可阅读。
+`src/content.js` 是世界、简历与项目页面的共享事实源；`src/render.js` 在构建时生成语义化 HTML。`/resume/`、`/handbook/` 与对应的 `.html` 都可以直接访问、刷新；不依赖客户端路由。关闭 JavaScript 或没有 WebGL 2 时，核心简历与项目仍可阅读。
 
 ## 内容与素材边界
 
 - 工作结果按业务分别归因；V5 始终标注试点，不将验证目标写成既有收益。
 - Fitme、江湖裁决、未来之家链接本人公开仓库，并使用各自仓库的原始项目截图。
 - 原 PDF 保持不变；HTML 仅公开邮箱和作品入口。
+- 手册页的正文与 16 张图来自本人飞书文档，图以静态 SVG 内置，不引用外部文档或第三方链接。
 - 地图、建筑、车辆、植被由程序化几何原创建模。人物剪纸插画根据本人照片通过 Imagegen 创作。
 - 没有后台、访客跟踪、AI API 调用或登录；不会上传访客输入。站外 Demo 有自己的服务与隐私边界。
 

@@ -19,4 +19,6 @@
 - 江湖裁决：`daox81319-jpg/jianghu-verdict` 的 `artifacts/ui/03_hearing.png`。
 - 未来之家：`daox81319-jpg/future-home-villa` 的 `renders/01_aerial.png`。
 
+手册页（`/handbook/`）的 16 张图示为本人手写 SVG，位于 `assets/handbook/`，不含第三方素材。视觉规范参考 [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) 的编辑式图示原则（克制配色、按节点类型区分、只用横平竖直连线），未复制其代码或成品图。
+
 人物插画位于 `assets/images/kai-paper-portrait.png`，使用内置 Imagegen 基于本人原始照片生成。主提示词：保留年轻中国男性的面容和黑色蓬松发型，蓝色卫衣、青柠贴纸电脑、挥手姿态，细描边、纸张纹理的独立杂志剪纸插画，无品牌或文字。第二轮仅将背景替换为纯奶油色 `#F6F2E8`，人物保持不变。它是插画，不是真实摄影作品。
