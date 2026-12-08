@@ -72,10 +72,6 @@ a{color:inherit}
 .note.think b{color:var(--rust)}
 
 .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px;margin:18px 0}
-.end{margin-top:40px;padding:26px;border-radius:6px;background:var(--g800);color:var(--mint)}
-.end b{display:block;font-size:19px;color:#fff;margin-bottom:8px}
-.end p{margin:0;font-size:14px;line-height:1.8;color:#c6ded1}
-.end a{color:#fff}
 
 @media(max-width:900px){
  .cols{grid-template-columns:1fr;gap:0}

@@ -81,6 +81,8 @@ const page = `<!doctype html>
 <meta property="og:description" content="结论会过时，判断的依据不会。">
 <meta property="og:type" content="article">
 <link rel="preload" href="/assets/fonts/inter-tight.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
 <link rel="stylesheet" href="/handbook/handbook.css">
 </head>
 <body>
@@ -89,18 +91,16 @@ const page = `<!doctype html>
 <header class="hero">
   <span class="eyebrow">the handbook / 评测与自动化评测平台</span>
   <h1>先说清<span class="mark">什么叫好</span>，<br>再让它每天都跑得起来。</h1>
-  <p class="lede">这份手册不复述 SOP。前两章是认知：AI Native 是一种什么思维，Personal Agent 会长成什么样。后两章是做法：评测怎么定义“好”，自动化怎么让每个版本都评得起。</p>
   <p class="sign">写于我入职 Bench Team 的最初两个月。结论会过时，判断的依据不会。</p>
   <div class="acts"><a class="btn solid" href="/">← 回到我的主页</a><a class="btn" href="#c1">直接读第一章</a></div>
 </header>
 <div class="cols">
-  <nav class="toc"><b>目录</b>${toc}<i>${chapters.length} 章 · 16 张图 · 一份还在改的认知</i></nav>
+  <nav class="toc"><b>目录</b>${toc}</nav>
   <article class="doc">
     ${front.length ? `<section class="front">${run(front)}</section>` : ""}
     ${chapters
       .map((c) => `<section id="c${c.no}"><h2><span>CH. 0${c.no}</span>${c.title}</h2>${run(c.body)}</section>`)
       .join("")}
-    <section class="end"><b>这份手册会一直改</b><p>有新判断，就写进来。想聊评测怎么做、自动化平台怎么落地，或者觉得我哪句判断不对，都欢迎：<a href="mailto:kk2804417203@163.com">kk2804417203@163.com</a></p></section>
   </article>
 </div>
 </div>

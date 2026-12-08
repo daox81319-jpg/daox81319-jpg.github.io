@@ -11,6 +11,8 @@
 <meta property="og:type" content="website">
 <link rel="preload" href="/assets/fonts/inter-tight.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/img/plate.webp" as="image">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
 <link rel="stylesheet" href="/site.css">
 <script>document.documentElement.classList.add('js');</script>
 </head>
@@ -32,7 +34,7 @@
 </main>
 <div class="ui">
  <div class="m-badge pre" aria-hidden="true"></div>
- <button class="tag t1 pre" type="button">my studio</button><button class="tag t2 pre" type="button">portfolio</button><a class="tag t5 pre" href="/handbook/">handbook</a><a class="tag t3 pre" href="#contacts">contacts</a><a class="tag t4 pre" href="#discuss">discuss a project</a>
+ <button class="tag t1 pre" type="button">my studio</button><button class="tag t2 pre" type="button">portfolio</button><a class="tag t5 pre" href="/handbook/">handbook</a><button class="tag t3 pre" type="button" aria-haspopup="dialog">about me</button><button class="tag t4 pre" type="button" aria-haspopup="dialog">contacts</button>
  <button class="center-logo" type="button">LUKE</button>
  <div class="hint pre"><span class="line"><i class="bead"></i></span><span>scroll into the work</span></div>
  <article class="ticket"><div class="holes"><i></i><i></i><i></i><i></i></div><h2></h2><div class="rows"></div></article>
@@ -42,17 +44,16 @@
 </div>
 <div class="panel" id="panel" role="dialog" aria-modal="true" aria-label="关于 Luke">
  <div class="sheet">
-  <button class="close" id="panelClose" aria-label="关闭">✕</button>
+  <button class="close" data-close aria-label="关闭">✕</button>
   <h3>关于我</h3>
-  <p>我是孔琳凯（Luke），在阶跃星辰做评测 Agent PM，负责 Intelligence Works Bench。我的工作不是给功能打个勾，而是先把“什么叫好”写成判得出对错的句子，再让每个版本都评得起。</p>
-  <p>判断很朴素：模型每隔几个月上一个台阶，今天精心设计的流程，下一代模型可能一句话就做完了。留得下来的不是流程，是团队对好体验的共识，和能把这份共识量出来的那套题。所以我把评测当成产品定义的一部分，不是发布前的一道手续。</p>
-  <p>Agent 交付的是结果，评测也得看结果。机票有没有订上、表单有没有交、日程有没有改，这些才算数；它说了什么，只是过程。</p>
-  <h4>SERVICES · 我能做什么</h4>
+  <p class="lead">孔琳凯（Luke），23 岁，计算机科班出身，AI Native Builder。</p>
+  <h4>个人总结</h4>
   <ul>
-   <li><b>把“好用”定义清楚</b>——需求效果对齐、能力边界与兜底策略</li>
-   <li><b>评测集设计</b>——广度 / 厚度 / 深度三个维度，先想人、后贴标签</li>
-   <li><b>自动化评测平台</b>——17,300 题，90%+ PA 场景自动化，人机一致性 90%+</li>
-   <li><b>AI Native 产品 0 → 1</b>——先试再写，需求直接写成评测集</li>
+   <li>大模型算法与前后端全栈背景，熟练掌握 Vibe Coding 和各类 Personal Agent 产品，探索与实践能力是我的长处。</li>
+   <li>高能 E 人。在极度混乱的初创环境里重建过秩序，从 0 到 1 主导搭起自动化评测平台，能同时拉动产品、算法、工程三拨人往前走。</li>
+   <li>熟读《毛选》。习惯先拆战略再看执行，能看清各方真实的利益诉求，在建团队共识和向上沟通上不费劲。</li>
+   <li>带过初创公司的核心业务，习惯在资源受限的高压下攻坚：目标拆细、过程盯住、小团队快速交付，做完一定复盘沉淀。</li>
+   <li>大学期间作为创始人做过软件开发创业项目，从需求调研、方案设计、技术选型到 MVP 开发与交付验收全程 0 到 1，累计商业化营收约 20 万元。</li>
   </ul>
   <h4>经历</h4>
   <ul>
@@ -61,14 +62,23 @@
    <li><b>NoDeskAI</b> · 智能客服 Agent AI PM</li>
    <li><b>长春理工大学</b> · 计算机科学与技术本科，Rank 3 / 289，国家奖学金</li>
   </ul>
-  <h4>联系我</h4>
   <div class="links">
-   <a href="mailto:kk2804417203@163.com">kk2804417203@163.com</a>
-   <a class="ghost" href="/handbook/">我的手册 ↗</a>
    <a class="ghost" href="/assets/luke-aipm.pdf" target="_blank" rel="noopener">简历 PDF ↗</a>
-   <a class="ghost" href="https://github.com/daox81319-jpg" target="_blank" rel="noopener">GitHub · daox81319-jpg</a>
+   <a class="ghost" href="/handbook/">我的手册 ↗</a>
+   <a class="ghost" href="https://github.com/daox81319-jpg" target="_blank" rel="noopener">GitHub ↗</a>
   </div>
  </div>
+</div>
+<div class="panel" id="panelContact" role="dialog" aria-modal="true" aria-label="联系方式">
+ <div class="sheet narrow">
+  <button class="close" data-close aria-label="关闭">✕</button>
+  <h3>联系我</h3>
+  <ul class="contact">
+   <li><span>邮箱</span><a href="mailto:kk2804417203@163.com">kk2804417203@163.com</a></li>
+   <li><span>电话</span><a href="tel:15535787215">15535787215</a></li>
+  </ul>
+ </div>
+</div>
 <script src="/app.js"></script>
 </body>
 </html>

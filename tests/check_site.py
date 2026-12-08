@@ -56,11 +56,31 @@ for needle in ("HI, I AM LUKE", "agent evaluation", "my studio", "portfolio", "L
         errors.append(f"index.html: missing {needle}")
 if 'href="/handbook/"' not in index:
     errors.append("index.html: no entry to /handbook/")
+# Right-hand tags: "about me" opens the summary panel, "contacts" opens the email/phone panel.
+for tag, panel, label in (("tag t3", "panel", "about me"), ("tag t4", "panelContact", "contacts")):
+    if f'class="{tag} pre"' not in index:
+        errors.append(f"index.html: missing {label} tag")
+    if f'id="{panel}"' not in index:
+        errors.append(f"index.html: missing #{panel}")
+if "discuss a project" in index:
+    errors.append("index.html: old discuss-a-project entry still present")
+if "个人总结" not in index:
+    errors.append("index.html: about-me panel has no 个人总结")
+for contact in ("kk2804417203@163.com", "tel:15535787215"):
+    if contact not in index:
+        errors.append(f"index.html: contacts panel missing {contact}")
+for landmark in ('href="/favicon.svg"', 'href="/assets/img/apple-touch-icon.png"'):
+    if landmark not in index:
+        errors.append(f"index.html: missing icon link {landmark}")
 if (ROOT / "handbook.html").read_text() != book:
     errors.append("/handbook.html and /handbook/index.html differ")
 for needle in ("CH. 01", "CH. 05", "我的思考"):
     if needle not in book:
         errors.append(f"handbook: missing {needle}")
+# Filler copy was removed on request; keep it out.
+for gone in ("这份手册不复述 SOP", "一份还在改的认知", "这份手册会一直改"):
+    if gone in book:
+        errors.append(f"handbook: leftover filler text {gone}")
 diagrams = list((ROOT / "assets/handbook").glob("*.svg"))
 if len(diagrams) != 16:
     errors.append(f"assets/handbook: expected 16 diagrams, found {len(diagrams)}")
